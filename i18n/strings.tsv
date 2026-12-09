@@ -1,0 +1,654 @@
+# source	en	es	pt	sw	arc
+0 (on the points)	0 (on the points)	0 (sobre los puntos)	0 (sobre os pontos)	0 (juu ya nukta)	0 (al nuqze)
+1 = sí, 0 = no	1 = yes, 0 = no	1 = sí, 0 = no	1 = sim, 0 = não	1 = ndiyo, 0 = hapana	1 = in, 0 = la
+1 Blender Unit = 1 Unit	1 Blender Unit = 1 Unit	1 unidad de Blender = 1 unidad	1 unidade do Blender = 1 unidade	Kipimo 1 cha Blender = kipimo 1	1 mshuhta d-Blender = 1 mshuhta
+360 deg = evenly around; less = from the original on	360 deg = evenly around; less = from the original on	360° = repartido alrededor; menos = desde el original	360° = distribuído em volta; menos = a partir do original	360° = sawasawa kuzunguka; chini = kuanzia asili	360° = shawya hdhar; bassir = men rishaya
+3D View	3D View	Vista 3D	Vista 3D	Mwonekano wa 3D	Hzaya 3D
+3D Viewport > header > Sketch KMP	3D Viewport > header > Sketch KMP	Visor 3D > cabecera > Sketch KMP	Viewport 3D > cabeçalho > Sketch KMP	Kionyeshi 3D > kichwa > Sketch KMP	Hzaya 3D > resha > Sketch KMP
+A + centro (o L): elegir dirección	A + center (or L): choose direction	A + centro (o L): elegir dirección	A + centro (ou L): escolher direção	A + katikati (au L): chagua mwelekeo	A + mṣaʿta (aw L): gbi urḥa
+A spline can be tangent to a line, circle, arc or ellipse (not to another spline)	A spline can be tangent to a line, circle, arc or ellipse (not to another spline)	Una spline puede ser tangente a una línea, círculo, arco o elipse (no a otra spline)	Uma spline pode ser tangente a uma linha, círculo, arco ou elipse (não a outra spline)	Spline inaweza kugusa mstari, duara, tao au duaradufu (si spline nyingine)	Spline mṣya d-tqarrab l-sarta, ḥudra, qeshta aw ellipse (la l-spline ḥreta)
+Add the shape	Add the shape	Añadir la forma	Adicionar a forma	Ongeza umbo	Awsep dmuta
+Add the shape to the mesh	Add the shape to the mesh	Añadir la forma a la malla	Adicionar a forma à malha	Ongeza umbo kwenye matundu	Awsep dmuta l-mesh
+Agujero	Hole	Agujero	Furo	Tundu	Nqba
+Agujeros	Holes	Agujeros	Furos	Matundu	Nqbe
+Agujeros/ejes por diámetro, resto por radio	Holes/shafts by diameter, the rest by radius	Agujeros/ejes por diámetro, resto por radio	Furos/eixos por diâmetro, o resto por raio	Matundu/mihimili kwa kipenyo, vingine kwa nusu kipenyo	Nqbe/ṣirwatha b-qaṭra, sharka b-ṣemḥa
+Ajustes del detector	Detector settings	Ajustes del detector	Ajustes do detector	Mipangilio ya kitambuzi	Tuqane d-bḥaya
+Aligned Dimension	Aligned Dimension	Cota alineada	Cota alinhada	Kipimo kilichopangwa	Mshuhta trisa
+Along several lines / arcs / circles / splines, turning with the path	Along several lines / arcs / circles / splines, turning with the path	A lo largo de varias líneas / arcos / círculos / splines, girando con el camino	Ao longo de várias linhas / arcos / círculos / splines, girando com o caminho	Kando ya mistari / matao / duara / spline kadhaa, ikigeuka na njia	ʿAl sarte / qeshte / ḥudre / spline sagi'e, mettpak ʿam urḥa
+Alterna toda la malla	Toggle the whole mesh	Alterna toda la malla	Alternar toda a malha	Badili matundu yote	Ḥalep mesh kulah
+Alterna todos los objetos	Toggle all objects	Alterna todos los objetos	Alternar todos os objetos	Badili vitu vyote	Ḥalep kul ṣebwatha
+Alternar todo	Toggle all	Alternar todo	Alternar tudo	Badili vyote	Ḥalep kul
+Ambas	Both	Ambas	Ambas	Zote mbili	Tartehen
+An ellipse can be tangent to a line, a circle/arc or another ellipse	An ellipse can be tangent to a line, a circle/arc or another ellipse	Una elipse puede ser tangente a una línea, un círculo/arco u otra elipse	Uma elipse pode ser tangente a uma linha, um círculo/arco ou outra elipse	Duaradufu inaweza kugusa mstari, duara/tao au duaradufu nyingine	Ellipse mṣya d-tqarrab l-sarta, ḥudra/qeshta aw ellipse ḥreta
+Analizar malla	Analyze mesh	Analizar malla	Analisar malha	Chambua matundu	Bḥi mesh
+Ancho de franja	Strip width	Ancho de franja	Largura da faixa	Upana wa ukanda	Petya d-ʿaqqa
+Angle	Angle	Ángulo	Ângulo	Pembe	Zawita
+Angle Dimension	Angle Dimension	Cota de ángulo	Cota de ângulo	Kipimo cha pembe	Mshuhta d-zawita
+Anillo	Ring	Anillo	Anel	Pete	ʿezqta
+Animaciones	Animations	Animaciones	Animações	Mihuisho	Zawʿe
+Animated icons in the accent color of the theme	Animated icons in the accent color of the theme	Iconos animados con el color de acento del tema	Ícones animados na cor de destaque do tema	Aikoni zinazosonga kwa rangi kuu ya mandhari	Ṣalme zayʿe b-gawna d-ṭeksa
+Animated icons, each button with its own color (Blender orange/blue + FreeCAD red/yellow/green)	Animated icons, each button with its own color (Blender orange/blue + FreeCAD red/yellow/green)	Iconos animados, cada botón con su color (naranja/azul de Blender + rojo/amarillo/verde de FreeCAD)	Ícones animados, cada botão com sua cor (laranja/azul do Blender + vermelho/amarelo/verde do FreeCAD)	Aikoni zinazosonga, kila kitufe na rangi yake (machungwa/bluu ya Blender + nyekundu/njano/kijani ya FreeCAD)	Ṣalme zayʿe, kul qurṭa b-gawneh (Blender + FreeCAD)
+Animated icons, each button with its own color (same palette as Sketch KMP)	Animated icons, each button with its own color (same palette as Sketch KMP)	Iconos animados, cada botón con su color (misma paleta que Sketch KMP)	Ícones animados, cada botão com sua cor (mesma paleta do Sketch KMP)	Aikoni zinazosonga, kila kitufe na rangi yake (paleti sawa na Sketch KMP)	Ṣalme zayʿe, kul qurṭa b-gawneh (ḥda paleta ʿam Sketch KMP)
+Animation Duration (s)	Animation Duration (s)	Duración de la animación (s)	Duração da animação (s)	Muda wa mhuisho (s)	Mšakta d-zawʿa (s)
+Apply Boolean	Apply Boolean	Aplicar booleano	Aplicar booleano	Tekeleza Boolean	Shalem Boolean
+Apply Grid	Apply Grid	Aplicar rejilla	Aplicar grade	Tekeleza gridi	Shalem sbakta
+Arc	Arc	Arco	Arco	Tao	Qeshta
+Arc angle	Arc angle	Ángulo del arco	Ângulo do arco	Pembe ya tao	Zawita d-qeshta
+Arc Array	Arc Array	Array en arco	Array em arco	Mpangilio wa tao	Sidra b-qeshta
+Arc center, start, sweep, then width	Arc center, start, sweep, then width	Centro del arco, inicio, barrido y ancho	Centro do arco, início, varredura e largura	Katikati ya tao, mwanzo, mzunguko, kisha upana	Mṣaʿta d-qeshta, shurraya, ḥdara, w-petya
+Arc Chamfer	Arc Chamfer	Chaflán en arco	Chanfro em arco	Chamfer ya tao	Chamfer d-qeshta
+Arc chamfer	Arc chamfer	Chaflán en arco	Chanfro em arco	Chamfer ya tao	Chamfer d-qeshta
+Arc Length	Arc Length	Longitud de arco	Comprimento do arco	Urefu wa tao	Urka d-qeshta
+Arc length	Arc length	Longitud de arco	Comprimento do arco	Urefu wa tao	Urka d-qeshta
+Arc segments	Arc segments	Segmentos del arco	Segmentos do arco	Vipande vya tao	Pelge d-qeshta
+Arc width	Arc width	Ancho del arco	Largura do arco	Upana wa tao	Petya d-qeshta
+Arch	Arch	Curvatura	Curvatura	Mpindo	Kpipa
+Arch (0.5 = straight)	Arch (0.5 = straight)	Curvatura (0.5 = recto)	Curvatura (0.5 = reto)	Mpindo (0.5 = moja kwa moja)	Kpipa (0.5 = triṣ)
+Aristas paralelas a la elegida	Edges parallel to the chosen one	Aristas paralelas a la elegida	Arestas paralelas à escolhida	Kingo sambamba na iliyochaguliwa	Sapwatha shawyatha l-gbitha
+Around a center point you click	Around a center point you click	Alrededor de un punto central que eliges	Em volta de um ponto central que você clica	Kuzunguka nukta ya katikati unayobofya	Hdhar nuqza mṣaʿta d-gabet
+Arrow Step	Arrow Step	Paso de flecha	Passo da seta	Hatua ya mshale	Pesʿa d-gerra
+Ascendientes	Ancestors	Ascendientes	Ascendentes	Mababu	Abahata
+Auto	Auto	Auto	Auto	Otomatiki	Mennaphsheh
+Auto (fill the line)	Auto (fill the line)	Auto (llenar la línea)	Auto (preencher a linha)	Otomatiki (jaza mstari)	Mennaphsheh (mli sarta)
+Auto (fill the path)	Auto (fill the path)	Auto (llenar el camino)	Auto (preencher o caminho)	Otomatiki (jaza njia)	Mennaphsheh (mli urḥa)
+Auto (where the object is)	Auto (where the object is)	Auto (donde está el objeto)	Auto (onde está o objeto)	Otomatiki (kitu kilipo)	Mennaphsheh (aykā d-ṣebwta)
+Auto Clip Distance	Auto Clip Distance	Distancia de recorte automática	Distância de recorte automática	Umbali wa kukata otomatiki	Rḥiqutha d-psaqa mennaphsheh
+Auto-hide after operation	Auto-hide after operation	Ocultar tras la operación	Ocultar após a operação	Ficha baada ya operesheni	Ṭashi batar ʿbada
+Añadir	Add	Añadir	Adicionar	Ongeza	Awsep
+Back	Back	Atrás	Voltar	Rudi	Hpuk
+Base point	Base point	Punto base	Ponto base	Nukta ya msingi	Nuqza d-shetesta
+Between two lines, or the angle of an arc	Between two lines, or the angle of an arc	Entre dos líneas, o el ángulo de un arco	Entre duas linhas, ou o ângulo de um arco	Kati ya mistari miwili, au pembe ya tao	Bayni tarten sarte, aw zawita d-qeshta
+Between two points: along the segment or filling a polygon	Between two points: along the segment or filling a polygon	Entre dos puntos: a lo largo del segmento o llenando un polígono	Entre dois pontos: ao longo do segmento ou preenchendo um polígono	Kati ya nukta mbili: kando ya kipande au kujaza poligoni	Bayni tarten nuqze: ʿal pelga aw mli poligon
+Boolean	Boolean	Booleano	Booleano	Boolean	Boolean
+Boolean modes	Boolean modes	Modos booleanos	Modos booleanos	Njia za Boolean	Zne d-Boolean
+Booleans	Booleans	Booleanos	Booleanos	Boolean	Boolean
+Booleans and Sketches	Booleans and Sketches	Booleanos y sketches	Booleanos e sketches	Boolean na michoro	Boolean w-rushme
+Bucle	Loop	Bucle	Loop	Kitanzi	Ḥedra
+Bucle + anillo	Loop + ring	Bucle + anillo	Loop + anel	Kitanzi + pete	Ḥedra + ʿezqta
+Bucle a lo largo de la arista	Loop along the edge	Bucle a lo largo de la arista	Loop ao longo da aresta	Kitanzi kando ya ukingo	Ḥedra ʿal sapta
+Bucles y patrones	Loops and patterns	Bucles y patrones	Loops e padrões	Vitanzi na mifumo	Ḥedre w-ṭupse
+Camera view	Camera view	Vista de cámara	Vista da câmera	Mwonekano wa kamera	Hzaya d-kamera
+Cancel	Cancel	Cancelar	Cancelar	Ghairi	Shboq
+Cara plana	Flat face	Cara plana	Face plana	Uso bapa	Parṣupa pshiṭa
+Caras planas	Flat faces	Caras planas	Faces planas	Nyuso bapa	Parṣupe pshiṭe
+Cell (BU)	Cell (BU)	Celda (BU)	Célula (BU)	Kisanduku (BU)	Beta (BU)
+Center point	Center point	Punto central	Ponto central	Nukta ya katikati	Nuqza mṣaʿta
+Center Point Arc Slot	Center Point Arc Slot	Ranura de arco por centro	Rasgo de arco por centro	Mfereji wa tao kwa katikati	Ṣdaʿa d-qeshta b-mṣaʿta
+Center Point Slot	Center Point Slot	Ranura por punto central	Rasgo por ponto central	Mfereji kwa nukta ya katikati	Ṣdaʿa b-nuqza mṣaʿta
+Center point: center, start, sweep	Center point: center, start, sweep	Punto central: centro, inicio, barrido	Ponto central: centro, início, varredura	Nukta ya katikati: katikati, mwanzo, mzunguko	Nuqza mṣaʿta: mṣaʿta, shurraya, ḥdara
+Center to Center Slot	Center to Center Slot	Ranura de centro a centro	Rasgo de centro a centro	Mfereji katikati hadi katikati	Ṣdaʿa men mṣaʿta l-mṣaʿta
+Center, end center, then width	Center, end center, then width	Centro, centro final y ancho	Centro, centro final e largura	Katikati, katikati ya mwisho, kisha upana	Mṣaʿta, mṣaʿta d-ḥarta, w-petya
+Center, end of the first axis, then the other radius	Center, end of the first axis, then the other radius	Centro, extremo del primer eje y el otro radio	Centro, fim do primeiro eixo e o outro raio	Katikati, mwisho wa mhimili wa kwanza, kisha nusu kipenyo kingine	Mṣaʿta, ḥarta d-ṣirta qadmayta, w-ṣemḥa ḥrena
+Center, then a corner (the circle passes through the corners)	Center, then a corner (the circle passes through the corners)	Centro y una esquina (el círculo pasa por las esquinas)	Centro e um canto (o círculo passa pelos cantos)	Katikati, kisha kona (duara inapita kwenye kona)	Mṣaʿta w-zawita (ḥudra ʿabra b-zawyatha)
+Center, then the middle of a side (the circle touches the sides)	Center, then the middle of a side (the circle touches the sides)	Centro y el medio de un lado (el círculo toca los lados)	Centro e o meio de um lado (o círculo toca os lados)	Katikati, kisha kati ya upande (duara inagusa pande)	Mṣaʿta w-mṣaʿta d-gaba (ḥudra qarba l-gabbe)
+Centered Array	Centered Array	Array centrado	Array centralizado	Mpangilio wa katikati	Sidra mṣaʿtaya
+Centimeters	Centimeters	Centímetros	Centímetros	Sentimita	Centimetre
+Chaflanes	Chamfers	Chaflanes	Chanfros	Chamfer	Chamfere
+Chaflán	Chamfer	Chaflán	Chanfro	Chamfer	Chamfer
+Chaflán mín.	Chamfer min.	Chaflán mín.	Chanfro mín.	Chamfer chini	Chamfer zʿura
+Chaflán ángulo máx. (°)	Chamfer max. angle (°)	Chaflán ángulo máx. (°)	Ângulo máx. do chanfro (°)	Pembe kubwa ya chamfer (°)	Zawita rabta d-chamfer (°)
+Chaflán ángulo mín. (°)	Chamfer min. angle (°)	Chaflán ángulo mín. (°)	Ângulo mín. do chanfro (°)	Pembe ndogo ya chamfer (°)	Zawita zʿurta d-chamfer (°)
+Chamfer	Chamfer	Chaflán	Chanfro	Chamfer	Chamfer
+Chamfer segments	Chamfer segments	Segmentos del chaflán	Segmentos do chanfro	Vipande vya chamfer	Pelge d-chamfer
+Chamfer width	Chamfer width	Ancho del chaflán	Largura do chanfro	Upana wa chamfer	Petya d-chamfer
+Chamfer: nothing to cut (pick corners where two curves meet)	Chamfer: nothing to cut (pick corners where two curves meet)	Chaflán: nada que cortar (elige esquinas donde se unen dos curvas)	Chanfro: nada para cortar (escolha cantos onde duas curvas se encontram)	Chamfer: hakuna cha kukata (chagua kona ambapo mikunjo miwili hukutana)	Chamfer: layt mendem l-mepsaq (gbi zawyatha d-tarten kpipe)
+Change the colors	Change the colors	Cambiar los colores	Mudar as cores	Badilisha rangi	Shaḥlep gawne
+Choose how to finish the sketch	Choose how to finish the sketch	Elige cómo terminar el sketch	Escolha como terminar o sketch	Chagua jinsi ya kumaliza mchoro	Gbi aykanna d-tshallem rushma
+Choose the type of sketch	Choose the type of sketch	Elige el tipo de sketch	Escolha o tipo de sketch	Chagua aina ya mchoro	Gbi zna d-rushma
+Choosing a mode finishes the sketch (kept in the Sketch folder); then set the depth with the mouse. Esc = back	Choosing a mode finishes the sketch (kept in the Sketch folder); then set the depth with the mouse. Esc = back	Elegir un modo termina el sketch (se guarda en la carpeta Sketch); luego fija la profundidad con el ratón. Esc = atrás	Escolher um modo termina o sketch (fica na pasta Sketch); depois defina a profundidade com o mouse. Esc = voltar	Kuchagua njia humaliza mchoro (unahifadhiwa kwenye folda ya Sketch); kisha weka kina kwa kipanya. Esc = rudi	Gbaya d-zna mshallem rushma (nṭir b-Sketch); w-batreh sim ʿumqa b-ʿuqbra. Esc = hpuk
+Circ.	Circ.	Circ.	Circ.	Duara	Ḥudr.
+Circ. Pattern	Circ. Pattern	Patrón circ.	Padrão circ.	Mfumo wa duara	Ṭupsa ḥudraya
+Circle	Circle	Círculo	Círculo	Duara	Ḥudra
+Circle Array	Circle Array	Array en círculo	Array em círculo	Mpangilio wa duara	Sidra b-ḥudra
+Circle, arc, ellipse or spline	Circle, arc, ellipse or spline	Círculo, arco, elipse o spline	Círculo, arco, elipse ou spline	Duara, tao, duaradufu au spline	Ḥudra, qeshta, ellipse aw spline
+Circumscribed Polygon	Circumscribed Polygon	Polígono circunscrito	Polígono circunscrito	Poligoni inayozunguka	Poligon ḥdhar
+Classic	Classic	Clásico	Clássico	Ya zamani	ʿAtiqa
+Clear the area	Clear the area	Vaciar el área	Limpar a área	Futa eneo	Spi atra
+Clear the path	Clear the path	Vaciar el camino	Limpar o caminho	Futa njia	Spi urḥa
+Clear the points	Clear the points	Vaciar los puntos	Limpar os pontos	Futa nukta	Spi nuqze
+Click a corner, Shift = whole chain	Click a corner, Shift = whole chain	Clic en una esquina, Shift = toda la cadena	Clique em um canto, Shift = toda a cadeia	Bofya kona, Shift = mnyororo wote	Qush zawita, Shift = kulah shalshlta
+Click a face of a model	Click a face of a model	Clic en una cara de un modelo	Clique em uma face de um modelo	Bofya uso wa kielelezo	Qush parṣupa d-ṭupsa
+Click a line/arc end, then the object it ends tangent to	Click a line/arc end, then the object it ends tangent to	Clic en el extremo de una línea/arco, luego en el objeto al que termina tangente	Clique na ponta de uma linha/arco, depois no objeto onde termina tangente	Bofya mwisho wa mstari/tao, kisha kitu kinachoishia kukigusa	Qush ḥarta d-sarta/qeshta, w-batreh ṣebwta d-mqarbanita lah
+Click a point outside the ellipse	Click a point outside the ellipse	Clic en un punto fuera de la elipse	Clique em um ponto fora da elipse	Bofya nukta nje ya duaradufu	Qush nuqza lbar men ellipse
+Click a vertex / point (snaps)	Click a vertex / point (snaps)	Clic en un vértice / punto (se engancha)	Clique em um vértice / ponto (encaixa)	Bofya kipeo / nukta (hushika)	Qush rysha / nuqza (metqbaʿ)
+Click a vertex: plane between its faces	Click a vertex: plane between its faces	Clic en un vértice: plano entre sus caras	Clique em um vértice: plano entre suas faces	Bofya kipeo: bapa kati ya nyuso zake	Qush rysha: pshiṭa bayni parṣupaw
+Click control points; the curve is pulled toward them	Click control points; the curve is pulled toward them	Clic en puntos de control; la curva se acerca a ellos	Clique nos pontos de controle; a curva é puxada para eles	Bofya nukta za udhibiti; mkunjo huvutwa kwao	Qush nuqze d-ḥuqqa; kpipa metngdha lwathhen
+Click edges: the plane leans on them	Click edges: the plane leans on them	Clic en aristas: el plano se apoya en ellas	Clique nas arestas: o plano se apoia nelas	Bofya kingo: bapa hutegemea juu yake	Qush sapwatha: pshiṭa msamekh ʿlayhen
+Click here to close	Click here to close	Clic aquí para cerrar	Clique aqui para fechar	Bofya hapa kufunga	Qush hrka l-meḥad
+Click on a line, circle, arc or ellipse	Click on a line, circle, arc or ellipse	Clic en una línea, círculo, arco o elipse	Clique em uma linha, círculo, arco ou elipse	Bofya mstari, duara, tao au duaradufu	Qush sarta, ḥudra, qeshta aw ellipse
+Click one vertex: all its edges count (45 deg target).  Shift + wheel = other solution	Click one vertex: all its edges count (45 deg target).  Shift + wheel = other solution	Clic en un vértice: cuentan todas sus aristas (45°). Shift + rueda = otra solución	Clique em um vértice: todas as suas arestas contam (45°). Shift + roda = outra solução	Bofya kipeo kimoja: kingo zake zote huhesabiwa (45°). Shift + gurudumu = suluhisho jingine	Qush ḥad rysha: kulhen sapwathah mtmanyan (45°). Shift + gigla = shrayta ḥreta
+Click the base point	Click the base point	Clic en el punto base	Clique no ponto base	Bofya nukta ya msingi	Qush nuqza d-shetesta
+Click the edges that close the area, then pick what to repeat	Click the edges that close the area, then pick what to repeat	Clic en las aristas que cierran el área y elige qué repetir	Clique nas arestas que fecham a área e escolha o que repetir	Bofya kingo zinazofunga eneo, kisha chagua cha kurudia	Qush sapwatha d-aḥdan atra, w-gbi mana d-tetnē
+Click the end of a line or arc to start a tangent arc	Click the end of a line or arc to start a tangent arc	Clic en el extremo de una línea o arco para empezar un arco tangente	Clique na ponta de uma linha ou arco para iniciar um arco tangente	Bofya mwisho wa mstari au tao kuanza tao linalogusa	Qush ḥarta d-sarta aw qeshta l-mshare qeshta mqarbanita
+Click the line, circle or arc the new arc must end tangent to	Click the line, circle or arc the new arc must end tangent to	Clic en la línea, círculo o arco donde el nuevo arco debe terminar tangente	Clique na linha, círculo ou arco onde o novo arco deve terminar tangente	Bofya mstari, duara au tao ambapo tao jipya linapaswa kuishia likigusa	Qush sarta, ḥudra aw qeshta d-qeshta ḥdatta tshalem mqarbanita
+Click the number and type it (3 or more), or use - / +	Click the number and type it (3 or more), or use - / +	Clic en el número y escríbelo (3 o más), o usa - / +	Clique no número e digite (3 ou mais), ou use - / +	Bofya nambari na uiandike (3 au zaidi), au tumia - / +	Qush menyana w-ktob (3 aw yattir), aw pʿol - / +
+Click the pivot point	Click the pivot point	Clic en el punto de giro	Clique no ponto de giro	Bofya nukta ya mzunguko	Qush nuqza d-hpakha
+Click to apply	Click to apply	Clic para aplicar	Clique para aplicar	Bofya kutekeleza	Qush l-shallamu
+Click to place - Tab: type values	Click to place - Tab: type values	Clic para colocar - Tab: escribir valores	Clique para posicionar - Tab: digitar valores	Bofya kuweka - Tab: andika thamani	Qush l-sama - Tab: ktob mnyane
+Click, Shift or drag a box for many	Click, Shift or drag a box for many	Clic, Shift o arrastra un recuadro para varios	Clique, Shift ou arraste uma caixa para vários	Bofya, Shift au buruta kisanduku kwa vingi	Qush, Shift aw ngod tibuta l-sagi'e
+Click, Shift or drag a box to pick many. B follows A	Click, Shift or drag a box to pick many. B follows A	Clic, Shift o arrastra un recuadro para varios. B sigue a A	Clique, Shift ou arraste uma caixa para vários. B segue A	Bofya, Shift au buruta kisanduku kwa vingi. B hufuata A	Qush, Shift aw ngod tibuta l-sagi'e. B azel batar A
+Click, Shift or drag a box; then Next	Click, Shift or drag a box; then Next	Clic, Shift o arrastra un recuadro; luego Siguiente	Clique, Shift ou arraste uma caixa; depois Próximo	Bofya, Shift au buruta kisanduku; kisha Ifuatayo	Qush, Shift aw ngod tibuta; w-batreh Daʿbatreh
+Click: start, then pick its plane	Click: start, then pick its plane	Clic: empezar, luego elegir su plano	Clique: começar, depois escolher o plano	Bofya: anza, kisha chagua bapa lake	Qush: shari, w-batreh gbi pshiṭeh
+Close the sketch	Close the sketch	Cerrar el sketch	Fechar o sketch	Funga mchoro	Aḥod rushma
+Close the sketch and choose how it leaves	Close the sketch and choose how it leaves	Cerrar el sketch y elegir cómo sale	Fechar o sketch e escolher como ele sai	Funga mchoro na uchague jinsi unavyotoka	Aḥod rushma w-gbi aykanna npheq
+Closed shapes become faces	Closed shapes become faces	Las formas cerradas se vuelven caras	Formas fechadas viram faces	Maumbo yaliyofungwa huwa nyuso	Dmawatha aḥidatha hawyan parṣupe
+Coincident	Coincident	Coincidente	Coincidente	Sanjari	Mshawya
+Colección	Collection	Colección	Coleção	Mkusanyiko	Knushya
+Collinear	Collinear	Colineal	Colinear	Kwenye mstari mmoja	B-ḥda sarta
+Commands (empty = no key; click a field and press the key you want)	Commands (empty = no key; click a field and press the key you want)	Comandos (vacío = sin tecla; clic en un campo y pulsa la tecla que quieras)	Comandos (vazio = sem tecla; clique num campo e pressione a tecla desejada)	Amri (tupu = hakuna kitufe; bofya sehemu na ubonyeze kitufe unachotaka)	Puqdane (sriqa = layt qurṭa; qush dukta w-dush qurṭa d-ṣabet)
+Como Blender por defecto	Like Blender by default	Como Blender por defecto	Como o Blender por padrão	Kama Blender kwa chaguo-msingi	Ayk Blender b-ʿyada
+Concentric	Concentric	Concéntrico	Concêntrico	Katikati moja	Ḥad mṣaʿta
+Cons.	Cons.	Restr.	Restr.	Vizuizi	Ḥuqq.
+Constr.	Constr.	Constr.	Constr.	Ujenzi	Bnyan
+Constraint highlight	Constraint highlight	Resaltado de restricciones	Destaque de restrições	Mwangaza wa vizuizi	Nahhira d-ḥuqqe
+CONSTRAINTS	CONSTRAINTS	RESTRICCIONES	RESTRIÇÕES	VIZUIZI	ḤUQQE
+Construction	Construction	Construcción	Construção	Ujenzi	Bnyana
+Continuo	Continuous	Continuo	Contínuo	Endelevu	Amina
+Continuous Sketch	Continuous Sketch	Sketch continuo	Sketch contínuo	Mchoro endelevu	Rushma amina
+Control Point Spline	Control Point Spline	Spline por puntos de control	Spline por pontos de controle	Spline kwa nukta za udhibiti	Spline b-nuqze d-ḥuqqa
+Converter	Converter	Conversor	Conversor	Kibadilishaji	Mhapkhana
+Copy the inside out	Copy the inside out	Copiar el interior afuera	Copiar o interior para fora	Nakili ndani nje	Shqol gawaya l-bar
+Copy Value	Copy Value	Copiar valor	Copiar valor	Nakili thamani	Shqol mnyana
+Copy what is inside the shape to a new object	Copy what is inside the shape to a new object	Copiar lo que está dentro de la forma a un objeto nuevo	Copiar o que está dentro da forma para um novo objeto	Nakili kilicho ndani ya umbo kwenye kitu kipya	Shqol mendem d-b-gaw dmuta l-ṣebwta ḥdatta
+Count	Count	Cantidad	Quantidade	Idadi	Menyana
+Counts include the original	Counts include the original	La cantidad incluye el original	A contagem inclui o original	Idadi inajumuisha asili	Menyana ʿam rishaya
+Create	Create	Crear	Criar	Unda	Brī
+Create new face	Create new face	Crear cara nueva	Criar nova face	Unda uso mpya	Brī parṣupa ḥdatta
+Crecer / Reducir	Grow / Shrink	Crecer / Reducir	Crescer / Reduzir	Kuza / Punguza	Rbi / Zʿar
+Crecer por caras	Grow by faces	Crecer por caras	Crescer por faces	Kua kwa nyuso	Rbi b-parṣupe
+Curva	Curve	Curva	Curva	Mkunjo	Kpipa
+Curve	Curve	Curva	Curva	Mkunjo	Kpipa
+Curve object	Curve object	Objeto curva	Objeto curva	Kitu cha mkunjo	Ṣebwta kpipta
+Curved faces, projected flat	Curved faces, projected flat	Caras curvas, proyectadas en plano	Faces curvas, projetadas em plano	Nyuso zilizopinda, zimeonyeshwa bapa	Parṣupe kpipe, mtarmyan l-pshiṭa
+Curved faces, unrolled flat	Curved faces, unrolled flat	Caras curvas, desplegadas en plano	Faces curvas, desdobradas em plano	Nyuso zilizopinda, zimekunjuliwa bapa	Parṣupe kpipe, prise l-pshiṭa
+Curves	Curves	Curvas	Curvas	Mikunjo	Kpipe
+Cut a corner with a straight line	Cut a corner with a straight line	Cortar una esquina con una línea recta	Cortar um canto com uma linha reta	Kata kona kwa mstari ulionyooka	Psoq zawita b-sarta trisa
+Cut and keep the removed part as another object	Cut and keep the removed part as another object	Cortar y conservar la parte quitada como otro objeto	Cortar e manter a parte removida como outro objeto	Kata na uhifadhi sehemu iliyoondolewa kama kitu kingine	Psoq w-nṭar menta d-shqilta ayk ṣebwta ḥreta
+Cut away the piece (click it, or drag across several)	Cut away the piece (click it, or drag across several)	Quitar el trozo (clic en él, o arrastra por varios)	Remover o pedaço (clique nele, ou arraste por vários)	Ondoa kipande (kibofye, au buruta juu ya vingi)	Shqol pelga (qush beh, aw ngod ʿal sagi'e)
+Cut edges (optional; combine them)	Cut edges (optional; combine them)	Bordes del corte (opcional; combínalos)	Bordas do corte (opcional; combine)	Kingo za kukata (hiari; changanya)	Sapwatha d-psaqa (ṣbyanaya; mzog ennen)
+Cut Start Depth	Cut Start Depth	Profundidad inicial del corte	Profundidade inicial do corte	Kina cha mwanzo cha kukata	ʿUmqa d-shurraya d-psaqa
+Default for new curves	Default for new curves	Por defecto para curvas nuevas	Padrão para novas curvas	Chaguo-msingi kwa mikunjo mipya	ʿYada l-kpipe ḥdatte
+Delete Selected	Delete Selected	Borrar seleccionado	Excluir selecionado	Futa vilivyochaguliwa	Shqol gbitha
+Delete selected	Delete selected	Borrar seleccionado	Excluir selecionado	Futa vilivyochaguliwa	Shqol gbitha
+Depth	Depth	Profundidad	Profundidade	Kina	ʿUmqa
+Descendientes	Descendants	Descendientes	Descendentes	Vizazi	Yalde
+Detector de rasgos	Feature detector	Detector de rasgos	Detector de detalhes	Kitambuzi cha vipengele	Bḥaya d-ṣurathe
+Diameter	Diameter	Diámetro	Diâmetro	Kipenyo	Qaṭra
+Diameter Dimension	Diameter Dimension	Cota de diámetro	Cota de diâmetro	Kipimo cha kipenyo	Mshuhta d-qaṭra
+Difference	Difference	Diferencia	Diferença	Tofauti	Purshana
+Dim.	Dim.	Cota	Cota	Kipimo	Mshuh.
+Dimension	Dimension	Cota	Cota	Kipimo	Mshuhta
+Dimension field key	Dimension field key	Tecla del campo de cota	Tecla do campo de cota	Kitufe cha sehemu ya kipimo	Qurṭa d-dukta d-mshuhta
+Dimensions	Dimensions	Cotas	Cotas	Vipimo	Mshuhatha
+Dimensions only	Dimensions only	Solo cotas	Apenas cotas	Vipimo pekee	Mshuhatha balḥod
+Dims.	Dims.	Cotas	Cotas	Vipimo	Mshuh.
+Discard & exit	Discard & exit	Descartar y salir	Descartar e sair	Tupa na utoke	Shboq w-pooq
+Discrete or continuous sketch	Discrete or continuous sketch	Sketch discreto o continuo	Sketch discreto ou contínuo	Mchoro wa vipande au endelevu	Rushma prisha aw amina
+Discrete Sketch	Discrete Sketch	Sketch discreto	Sketch discreto	Mchoro wa vipande	Rushma prisha
+Distance	Distance	Distancia	Distância	Umbali	Rḥiqutha
+Distance between lines	Distance between lines	Distancia entre líneas	Distância entre linhas	Umbali kati ya mistari	Rḥiqutha bayni sarte
+Distance from the points	Distance from the points	Distancia desde los puntos	Distância dos pontos	Umbali kutoka nukta	Rḥiqutha men nuqze
+Doble clic = bucle	Double click = loop	Doble clic = bucle	Duplo clique = loop	Bofya mara mbili = kitanzi	Qushta tartenayta = ḥedra
+Doble clic: Shift añade · Ctrl quita · Alt anillo	Double click: Shift adds · Ctrl removes · Alt ring	Doble clic: Shift añade · Ctrl quita · Alt anillo	Duplo clique: Shift adiciona · Ctrl remove · Alt anel	Bofya mara mbili: Shift huongeza · Ctrl huondoa · Alt pete	Qushta tartenayta: Shift mawsep · Ctrl shaqel · Alt ʿezqta
+Done (Enter)	Done (Enter)	Listo (Enter)	Pronto (Enter)	Imekamilika (Enter)	Shlem (Enter)
+Drag a value left / right to change it · click to type	Drag a value left / right to change it · click to type	Arrastra un valor a izquierda / derecha para cambiarlo · clic para escribir	Arraste um valor para a esquerda / direita para mudar · clique para digitar	Buruta thamani kushoto / kulia kuibadilisha · bofya kuandika	Ngod mnyana l-smala / l-yamina l-shaḥlapu · qush l-ktaba
+Drag the title to move · Tab = next value · Esc = close	Drag the title to move · Tab = next value · Esc = close	Arrastra el título para mover · Tab = siguiente valor · Esc = cerrar	Arraste o título para mover · Tab = próximo valor · Esc = fechar	Buruta kichwa kusogeza · Tab = thamani ifuatayo · Esc = funga	Ngod resha l-mshaneyu · Tab = mnyana d-batreh · Esc = aḥod
+Dynamic Arc	Dynamic Arc	Arco dinámico	Arco dinâmico	Tao linalobadilika	Qeshta zayʿta
+Edge (mouth of the cut)	Edge (mouth of the cut)	Borde (boca del corte)	Borda (boca do corte)	Ukingo (mdomo wa kukata)	Sapta (pumma d-psaqa)
+Edge (mouth of the cut)	Edge (mouth of the cut)	Borde (boca del corte)	Borda (boca do corte)	Ukingo (mdomo wa kukata)	Sapta (pumma d-psaqa)
+Edge, fixed at 45 degrees	Edge, fixed at 45 degrees	Arista, fija a 45°	Aresta, fixa a 45°	Ukingo, umewekwa kwa 45°	Sapta, qbiʿta b-45°
+Edges to pick	Edges to pick	Aristas a elegir	Arestas a escolher	Kingo za kuchagua	Sapwatha l-gbaya
+Edit	Edit	Editar	Editar	Hariri	Tqen
+Edit Array	Edit Array	Editar array	Editar array	Hariri mpangilio	Tqen sidra
+Edit Boolean	Edit Boolean	Editar booleano	Editar booleano	Hariri Boolean	Tqen Boolean
+Edit Sketch	Edit Sketch	Editar sketch	Editar sketch	Hariri mchoro	Tqen rushma
+Edit Sketch changes the cut live	Edit Sketch changes the cut live	Editar el sketch cambia el corte en vivo	Editar o sketch muda o corte ao vivo	Kuhariri mchoro hubadilisha kukata papo hapo	Tqana d-rushma mshaḥlep psaqa ḥaya
+Editable sketch object	Editable sketch object	Objeto sketch editable	Objeto sketch editável	Kitu cha mchoro kinachoharirika	Ṣebwta d-rushma mettaqnana
+Eje	Axis	Eje	Eixo	Mhimili	Ṣirta
+Ejes / Bosses	Shafts / Bosses	Ejes / Bosses	Eixos / Ressaltos	Mihimili / Vipandio	Ṣirwatha / Bosse
+El bucle que va en esta dirección	The loop going in this direction	El bucle que va en esta dirección	O loop que vai nesta direção	Kitanzi kinachoenda upande huu	Ḥedra d-azla b-urḥa hade
+El toque solo abre el radial	Tap only opens the radial	El toque solo abre el radial	O toque só abre o radial	Kugusa hufungua tu menyu ya duara	Qushta balḥod ptaḥa radial
+Elige con el cursor o 1-8   ·   centro / L: bucles   ·   G: crecer   ·   Esc cancela	Choose with the pointer or 1-8   ·   center / L: loops   ·   G: grow   ·   Esc cancels	Elige con el cursor o 1-8   ·   centro / L: bucles   ·   G: crecer   ·   Esc cancela	Escolha com o cursor ou 1-8   ·   centro / L: loops   ·   G: crescer   ·   Esc cancela	Chagua kwa kipanya au 1-8   ·   katikati / L: vitanzi   ·   G: kuza   ·   Esc ghairi	Gbi b-ʿuqbra aw 1-8   ·   mṣaʿta / L: ḥedre   ·   G: rbi   ·   Esc shboq
+Elige con el cursor o 1-8   ·   Esc / clic derecho cancela	Choose with the pointer or 1-8   ·   Esc / right click cancels	Elige con el cursor o 1-8   ·   Esc / clic derecho cancela	Escolha com o cursor ou 1-8   ·   Esc / clique direito cancela	Chagua kwa kipanya au 1-8   ·   Esc / bofya kulia kughairi	Gbi b-ʿuqbra aw 1-8   ·   Esc / qushta d-yamina shboq
+Ellipse	Ellipse	Elipse	Elipse	Duaradufu	Ellipse
+Ellipse Array	Ellipse Array	Array en elipse	Array em elipse	Mpangilio wa duaradufu	Sidra b-ellipse
+Ellipse axis A	Ellipse axis A	Eje A de la elipse	Eixo A da elipse	Mhimili A wa duaradufu	Ṣirta A d-ellipse
+Ellipse axis B	Ellipse axis B	Eje B de la elipse	Eixo B da elipse	Mhimili B wa duaradufu	Ṣirta B d-ellipse
+Enable ViewCube	Enable ViewCube	Activar ViewCube	Ativar ViewCube	Washa ViewCube	ʿir ViewCube
+Encuadrar al recorrer	Frame while stepping	Encuadrar al recorrer	Enquadrar ao percorrer	Lenga unapopitia	Ṣyar b-hlakha
+Enlazado	Linked	Enlazado	Conectado	Zilizounganishwa	Nqipe
+Enter: use   Up/Down: choose   Esc: close	Enter: use   Up/Down: choose   Esc: close	Enter: usar   Arriba/Abajo: elegir   Esc: cerrar	Enter: usar   Cima/Baixo: escolher   Esc: fechar	Enter: tumia   Juu/Chini: chagua   Esc: funga	Enter: pʿol   ʿEl/Tḥeth: gbi   Esc: aḥod
+Entra a Edit Mode para detectar fillets,	Enter Edit Mode to detect fillets,	Entra a Edit Mode para detectar fillets,	Entre no Edit Mode para detectar fillets,	Ingia Edit Mode kutambua fillet,	ʿUl l-Edit Mode l-mebḥa fillete,
+Equal	Equal	Igual	Igual	Sawa	Shawya
+Error	Error	Error	Erro	Hitilafu	Ṭuʿyta
+Esc closes this window	Esc closes this window	Esc cierra esta ventana	Esc fecha esta janela	Esc hufunga dirisha hili	Esc aḥed kawta hade
+Etiquetas	Labels	Etiquetas	Rótulos	Lebo	Ktabe
+Exact	Exact	Exacto	Exato	Sahihi	Ḥatita
+Exit	Exit	Salir	Sair	Toka	Pooq
+Exit and discard the sketch?	Exit and discard the sketch?	¿Salir y descartar el sketch?	Sair e descartar o sketch?	Toka na kutupa mchoro?	Pooq w-shboq rushma?
+Extra rotation	Extra rotation	Rotación extra	Rotação extra	Mzunguko wa ziada	Hpakha yattira
+Extract	Extract	Extraer	Extrair	Toa	Apeq
+Face cut	Face cut	Corte de cara	Corte de face	Kata uso	Psaqa d-parṣupa
+Face sketch	Face sketch	Sketch de cara	Sketch de face	Mchoro wa uso	Rushma d-parṣupa
+Face sketch only fills closed shapes; lines and points stay as they are	Face sketch only fills closed shapes; lines and points stay as they are	El sketch de cara solo rellena formas cerradas; las líneas y puntos quedan como están	O sketch de face só preenche formas fechadas; linhas e pontos ficam como estão	Mchoro wa uso hujaza maumbo yaliyofungwa tu; mistari na nukta hubaki kama zilivyo	Rushma d-parṣupa mmalya balḥod dmawatha aḥidatha; sarte w-nuqze pyshen ayk d-ithayhen
+Facing the screen	Facing the screen	De frente a la pantalla	De frente para a tela	Ikitazama skrini	Lqubal pratha
+Fast	Fast	Rápido	Rápido	Haraka	Qalil
+Feet	Feet	Pies	Pés	Futi	Regle
+Fill Array	Fill Array	Array de relleno	Array de preenchimento	Mpangilio wa kujaza	Sidra d-mluya
+Fillet radius	Fillet radius	Radio del fillet	Raio do fillet	Nusu kipenyo cha fillet	Ṣemḥa d-fillet
+Fillet segments	Fillet segments	Segmentos del fillet	Segmentos do fillet	Vipande vya fillet	Pelge d-fillet
+Fillet width	Fillet width	Ancho del fillet	Largura do fillet	Upana wa fillet	Petya d-fillet
+Fillet: click near a corner where two curves meet (lines, arcs, ellipse arcs, splines)	Fillet: click near a corner where two curves meet (lines, arcs, ellipse arcs, splines)	Fillet: clic cerca de una esquina donde se unen dos curvas (líneas, arcos, arcos de elipse, splines)	Fillet: clique perto de um canto onde duas curvas se encontram (linhas, arcos, arcos de elipse, splines)	Fillet: bofya karibu na kona ambapo mikunjo miwili hukutana (mistari, matao, matao ya duaradufu, spline)	Fillet: qush qarib l-zawita d-tarten kpipe (sarte, qeshte, qeshte d-ellipse, spline)
+Fillet: nothing to round (pick corners where two curves meet)	Fillet: nothing to round (pick corners where two curves meet)	Fillet: nada que redondear (elige esquinas donde se unen dos curvas)	Fillet: nada para arredondar (escolha cantos onde duas curvas se encontram)	Fillet: hakuna cha kuzungusha (chagua kona ambapo mikunjo miwili hukutana)	Fillet: layt mendem l-ḥdara (gbi zawyatha d-tarten kpipe)
+Fillet: the lines are parallel	Fillet: the lines are parallel	Fillet: las líneas son paralelas	Fillet: as linhas são paralelas	Fillet: mistari ni sambamba	Fillet: sarte shawyan
+Fillets	Fillets	Fillets	Fillets	Fillet	Fillete
+Fills a closed area with a grid of copies	Fills a closed area with a grid of copies	Llena un área cerrada con una rejilla de copias	Preenche uma área fechada com uma grade de cópias	Hujaza eneo lililofungwa kwa gridi ya nakala	Mmalya atra aḥidta b-sbakta d-pḥmathe
+Filtrar por radio	Filter by radius	Filtrar por radio	Filtrar por raio	Chuja kwa nusu kipenyo	Pros b-ṣemḥa
+Finish	Finish	Terminar	Concluir	Maliza	Shallem
+Finish Sketch	Finish Sketch	Terminar sketch	Concluir sketch	Maliza mchoro	Shallem rushma
+Finish sketch	Finish sketch	Terminar sketch	Concluir sketch	Maliza mchoro	Shallem rushma
+Finish sketch on the active mesh	Finish sketch on the active mesh	Terminar sketch en la malla activa	Concluir sketch na malha ativa	Maliza mchoro kwenye matundu hai	Shallem rushma ʿal mesh ʿaḅdanita
+Finish the Continuous Sketch?	Finish the Continuous Sketch?	¿Terminar el sketch continuo?	Concluir o sketch contínuo?	Maliza mchoro endelevu?	Shallem rushma amina?
+Finish the sketch?	Finish the sketch?	¿Terminar el sketch?	Concluir o sketch?	Maliza mchoro?	Shallem rushma?
+Fit Point Spline	Fit Point Spline	Spline por puntos de paso	Spline por pontos de passagem	Spline kwa nukta za kupita	Spline b-nuqze d-ʿbara
+Flat, on the ground	Flat, on the ground	Plano, sobre el suelo	Plano, no chão	Bapa, juu ya ardhi	Pshiṭa, ʿal arʿa
+Flip Normal	Flip Normal	Invertir normal	Inverter normal	Geuza normal	Hpok normal
+Flip Side	Flip Side	Cambiar de lado	Inverter lado	Geuza upande	Hpok gaba
+Flip side	Flip side	Cambiar de lado	Inverter lado	Geuza upande	Hpok gaba
+Floor (where it ends)	Floor (where it ends)	Fondo (donde termina)	Fundo (onde termina)	Sakafu (inapoishia)	Shetesta (aykā d-shalma)
+Floor Chamfer	Floor Chamfer	Chaflán de fondo	Chanfro de fundo	Chamfer ya sakafu	Chamfer d-shetesta
+Floor chamfer	Floor chamfer	Chaflán de fondo	Chanfro de fundo	Chamfer ya sakafu	Chamfer d-shetesta
+Floor chamfer segments	Floor chamfer segments	Segmentos del chaflán de fondo	Segmentos do chanfro de fundo	Vipande vya chamfer ya sakafu	Pelge d-chamfer d-shetesta
+Floor chamfer width	Floor chamfer width	Ancho del chaflán de fondo	Largura do chanfro de fundo	Upana wa chamfer ya sakafu	Petya d-chamfer d-shetesta
+Floor Fillet	Floor Fillet	Fillet de fondo	Fillet de fundo	Fillet ya sakafu	Fillet d-shetesta
+Floor fillet	Floor fillet	Fillet de fondo	Fillet de fundo	Fillet ya sakafu	Fillet d-shetesta
+Floor fillet segments	Floor fillet segments	Segmentos del fillet de fondo	Segmentos do fillet de fundo	Vipande vya fillet ya sakafu	Pelge d-fillet d-shetesta
+Floor fillet width	Floor fillet width	Ancho del fillet de fondo	Largura do fillet de fundo	Upana wa fillet ya sakafu	Petya d-fillet d-shetesta
+Framing Margin	Framing Margin	Margen de encuadre	Margem de enquadramento	Ukingo wa kulenga	Sypa d-ṣyara
+From	From	Desde	De	Kutoka	Men
+From the midpoint	From the midpoint	Desde el punto medio	Do ponto médio	Kutoka nukta ya kati	Men nuqza mṣaʿta
+Give a length, radius or angle	Give a length, radius or angle	Da una longitud, radio o ángulo	Dê um comprimento, raio ou ângulo	Toa urefu, nusu kipenyo au pembe	Hab urka, ṣemḥa aw zawita
+Go back to drawing	Go back to drawing	Volver a dibujar	Voltar a desenhar	Rudi kuchora	Hpuk l-rshama
+Grid	Grid	Rejilla	Grade	Gridi	Sbakta
+Grid Cell	Grid Cell	Celda de rejilla	Célula da grade	Kisanduku cha gridi	Beta d-sbakta
+Height	Height	Alto	Altura	Kimo	Rawma
+Hide Blender Navigation Gizmo	Hide Blender Navigation Gizmo	Ocultar el gizmo de navegación de Blender	Ocultar o gizmo de navegação do Blender	Ficha gizmo ya urambazaji ya Blender	Ṭashi gizmo d-hlakha d-Blender
+Hijos, nietos… de todo el linaje del activo	Children, grandchildren… the whole line below the active	Hijos, nietos… de todo el linaje del activo	Filhos, netos… toda a linhagem abaixo do ativo	Watoto, wajukuu… ukoo wote chini ya kilicho hai	Bnayya w-bnay bnayya… kulah sharbta l-teḥt men ʿaḅdanita
+Home view (isometric, frames the selection)	Home view (isometric, frames the selection)	Vista inicial (isométrica, encuadra la selección)	Vista inicial (isométrica, enquadra a seleção)	Mwonekano wa nyumbani (isometric, hulenga uteuzi)	Hzaya d-bayta (isometric, mṣayer gbitha)
+Horizontal	Horizontal	Horizontal	Horizontal	Mlalo	Pshiṭa
+Horizontal Dimension	Horizontal Dimension	Cota horizontal	Cota horizontal	Kipimo cha mlalo	Mshuhta pshiṭta
+Horizontal distance (two points or a line)	Horizontal distance (two points or a line)	Distancia horizontal (dos puntos o una línea)	Distância horizontal (dois pontos ou uma linha)	Umbali wa mlalo (nukta mbili au mstari)	Rḥiqutha pshiṭta (tarten nuqze aw sarta)
+Icon style	Icon style	Estilo de iconos	Estilo dos ícones	Mtindo wa aikoni	Ṭupsa d-ṣalme
+Inches	Inches	Pulgadas	Polegadas	Inchi	Ṣbaʿe
+Inscribed Polygon	Inscribed Polygon	Polígono inscrito	Polígono inscrito	Poligoni iliyo ndani	Poligon b-gaw
+Inset	Inset	Rebaje	Rebaixo	Mbonyeo	Ḥpirta
+INSPECT	INSPECT	INSPECCIONAR	INSPECIONAR	KAGUA	BḤI
+Instancias de la misma malla	Instances of the same mesh	Instancias de la misma malla	Instâncias da mesma malha	Nakala za matundu yale yale	Ṣalme d-ḥda mesh
+Intersect	Intersect	Intersección	Interseção	Makutano	Pgaʿta
+Invertir	Invert	Invertir	Inverter	Geuza	Hpok
+Invierte la selección	Invert the selection	Invierte la selección	Inverte a seleção	Geuza uteuzi	Hpok gbitha
+It becomes a curve object (in Edit Mode it switches to Object Mode first)	It becomes a curve object (in Edit Mode it switches to Object Mode first)	Se convierte en un objeto curva (en Edit Mode primero pasa a Object Mode)	Vira um objeto curva (no Edit Mode passa primeiro para Object Mode)	Huwa kitu cha mkunjo (katika Edit Mode hubadili kwanza kwenda Object Mode)	Hawya ṣebwta kpipta (b-Edit Mode qadmaya ʿabra l-Object Mode)
+Join	Join	Unir	Unir	Unganisha	Naqep
+Join two points	Join two points	Unir dos puntos	Unir dois pontos	Unganisha nukta mbili	Naqep tarten nuqze
+Keep Grid in Step with Units	Keep Grid in Step with Units	Mantener la rejilla al paso de las unidades	Manter a grade no passo das unidades	Weka gridi sambamba na vipimo	Nṭar sbakta ʿam mshuhatha
+Keep only the inside	Keep only the inside	Conservar solo el interior	Manter só o interior	Weka ndani tu	Nṭar gawaya balḥod
+Keep only what is inside	Keep only what is inside	Conservar solo lo de dentro	Manter só o que está dentro	Weka kilicho ndani tu	Nṭar d-b-gaw balḥod
+Keep only what is inside the shape	Keep only what is inside the shape	Conservar solo lo que está dentro de la forma	Manter só o que está dentro da forma	Weka kilicho ndani ya umbo tu	Nṭar d-b-gaw dmuta balḥod
+Keep Real Size	Keep Real Size	Mantener tamaño real	Manter tamanho real	Weka ukubwa halisi	Nṭar rabbutha sharirta
+Keep the piece apart	Keep the piece apart	Mantener la pieza aparte	Manter a peça à parte	Weka kipande kando	Nṭar pelga b-gaba
+Keep working	Keep working	Seguir trabajando	Continuar trabalhando	Endelea kufanya kazi	Amen ʿbada
+Keymap not available. Disable and enable the add-on.	Keymap not available. Disable and enable the add-on.	Atajos no disponibles. Desactiva y activa el add-on.	Atalhos indisponíveis. Desative e ative o add-on.	Vitufe havipatikani. Zima na uwashe add-on.	Qurṭe layt. Ṭpi w-ʿir add-on.
+Kilometers	Kilometers	Kilómetros	Quilômetros	Kilomita	Kilometre
+KMP (default)	KMP (default)	KMP (por defecto)	KMP (padrão)	KMP (chaguo-msingi)	KMP (ʿyada)
+La selección	The selection	La selección	A seleção	Uteuzi	Gbitha
+La selección no toca ningún rasgo	The selection touches no feature	La selección no toca ningún rasgo	A seleção não toca nenhum detalhe	Uteuzi haugusi kipengele chochote	Gbitha la qarba l-ṣurtha
+Language	Language	Idioma	Idioma	Lugha	Leshana
+Length	Length	Longitud	Comprimento	Urefu	Urka
+Length along an arc or spline	Length along an arc or spline	Longitud a lo largo de un arco o spline	Comprimento ao longo de um arco ou spline	Urefu kando ya tao au spline	Urka ʿal qeshta aw spline
+Line	Line	Línea	Linha	Mstari	Sarta
+Line Array	Line Array	Array en línea	Array em linha	Mpangilio wa mstari	Sidra b-sarta
+Live Boolean	Live Boolean	Booleano en vivo	Booleano ao vivo	Boolean hai	Boolean ḥaya
+Live cut, join, slice...	Live cut, join, slice...	Corte, unión, corte en dos en vivo...	Corte, união, fatia ao vivo...	Kata, unganisha, pasua papo hapo...	Psaqa, nqapa, pelga ḥaya...
+Lock	Lock	Bloquear	Travar	Funga	Aḥod
+Lock a shape in place	Lock a shape in place	Fijar una forma en su lugar	Fixar uma forma no lugar	Funga umbo mahali pake	Qbaʿ dmuta b-dukteh
+Lose this sketch	Lose this sketch	Perder este sketch	Perder este sketch	Poteza mchoro huu	Awbed rushma hana
+Make a line horizontal (or line up two points)	Make a line horizontal (or line up two points)	Línea horizontal (o alinear dos puntos)	Linha horizontal (ou alinhar dois pontos)	Mstari wa mlalo (au panga nukta mbili)	Sarta pshiṭta (aw trus tarten nuqze)
+Make a line vertical (or line up two points)	Make a line vertical (or line up two points)	Línea vertical (o alinear dos puntos)	Linha vertical (ou alinhar dois pontos)	Mstari wima (au panga nukta mbili)	Sarta zqifta (aw trus tarten nuqze)
+Mallas, curvas, luces…	Meshes, curves, lights…	Mallas, curvas, luces…	Malhas, curvas, luzes…	Matundu, mikunjo, taa…	Mesh, kpipe, nahhire…
+Mantén A en el visor: menú radial	Hold A in the viewport: radial menu	Mantén A en el visor: menú radial	Segure A na viewport: menu radial	Shikilia A kwenye kionyeshi: menyu ya duara	Aḥod A b-hzaya: radial
+Marcas en el visor	Marks in the viewport	Marcas en el visor	Marcas na viewport	Alama kwenye kionyeshi	Rushme b-hzaya
+Margin from the edge	Margin from the edge	Margen desde el borde	Margem da borda	Ukingo kutoka pembeni	Sypa men sapta
+Material	Material	Material	Material	Nyenzo	Hyula
+Menú radial (A)	Radial menu (A)	Menú radial (A)	Menu radial (A)	Menyu ya duara (A)	Radial (A)
+Mesh	Mesh	Malla	Malha	Matundu	Mesh
+Meters	Meters	Metros	Metros	Mita	Metre
+Micrometers	Micrometers	Micrómetros	Micrômetros	Mikromita	Mikrometre
+Midpoint	Midpoint	Punto medio	Ponto médio	Nukta ya kati	Nuqza mṣaʿta
+Midpoint Line	Midpoint Line	Línea desde el medio	Linha pelo meio	Mstari wa katikati	Sarta men mṣaʿta
+Miles	Miles	Millas	Milhas	Maili	Mile
+Millimeters	Millimeters	Milímetros	Milímetros	Milimita	Millimetre
+Mirror	Mirror	Simetría	Espelho	Kioo	Mḥazita
+Mirror, array, fillet and rectangle marks	Mirror, array, fillet and rectangle marks	Marcas de simetría, array, fillet y rectángulo	Marcas de espelho, array, fillet e retângulo	Alama za kioo, mpangilio, fillet na mstatili	Rushme d-mḥazita, sidra, fillet w-murabbaʿ
+Mismo material	Same material	Mismo material	Mesmo material	Nyenzo ile ile	Ḥda hyula
+Mismo tipo	Same type	Mismo tipo	Mesmo tipo	Aina ile ile	Ḥda zna
+Mismo tipo y radio que lo seleccionado	Same type and radius as the selection	Mismo tipo y radio que lo seleccionado	Mesmo tipo e raio que a seleção	Aina na nusu kipenyo sawa na uteuzi	Ḥda zna w-ṣemḥa ayk gbitha
+Mismos datos	Same data	Mismos datos	Mesmos dados	Data ile ile	Ḥda ṣbwatha
+Mode	Mode	Modo	Modo	Hali	Zna
+MODIFY	MODIFY	MODIFICAR	MODIFICAR	HARIRI	TQANA
+Mouth (where the cut starts)	Mouth (where the cut starts)	Boca (donde empieza el corte)	Boca (onde o corte começa)	Mdomo (kukata kunapoanza)	Pumma (aykā d-psaqa share)
+Move	Move	Mover	Mover	Sogeza	Shane
+Move to an option, click to use it	Move to an option, click to use it	Lleva el ratón a una opción y haz clic	Leve o mouse a uma opção e clique	Peleka kipanya kwenye chaguo, bofya kuitumia	Shane l-gbita, qush l-meḥshaḥ
+Multiple Planes (curved surfaces, continuous faces):	Multiple Planes (curved surfaces, continuous faces):	Varios planos (superficies curvas, caras continuas):	Vários planos (superfícies curvas, faces contínuas):	Mabapa mengi (nyuso zilizopinda, nyuso zinazofuatana):	Pshiṭe sagi'e (ʿeli kpipe, parṣupe amine):
+Máx.	Max.	Máx.	Máx.	Juu	Rab.
+Mín.	Min.	Mín.	Mín.	Chini	Zʿur.
+Nada	None	Nada	Nada	Hakuna	Layt
+Nada que seleccionar	Nothing to select	Nada que seleccionar	Nada para selecionar	Hakuna cha kuchagua	Layt mendem l-gbaya
+Native Size for New Objects	Native Size for New Objects	Tamaño nativo para objetos nuevos	Tamanho nativo para novos objetos	Ukubwa asili kwa vitu vipya	Rabbutha kyanayta l-ṣebwatha ḥdatte
+Navigation	Navigation	Navegación	Navegação	Urambazaji	Hlakha
+Necesitas	You need	Necesitas	Você precisa	Unahitaji	Sniq lak
+Necesitas un objeto activo	You need an active object	Necesitas un objeto activo	Você precisa de um objeto ativo	Unahitaji kitu hai	Sniq lak ṣebwta ʿaḅdanita
+Next	Next	Siguiente	Próximo	Ifuatayo	Daʿbatreh
+Ninguno detectado	None detected	Ninguno detectado	Nenhum detectado	Hakuna kilichogunduliwa	Layt d-ettbḥi
+No tangent arc reaches that object from here	No tangent arc reaches that object from here	Ningún arco tangente llega a ese objeto desde aquí	Nenhum arco tangente chega a esse objeto daqui	Hakuna tao linalogusa linalofika kitu hicho kutoka hapa	Layt qeshta mqarbanita d-maṭya l-ṣebwta hay men hrka
+No tiene ascendientes	Has no ancestors	No tiene ascendientes	Não tem ascendentes	Hakina mababu	Layt leh abahata
+No tiene descendientes	Has no descendants	No tiene descendientes	Não tem descendentes	Hakina vizazi	Layt leh yalde
+No tool matches	No tool matches	Ninguna herramienta coincide	Nenhuma ferramenta corresponde	Hakuna zana inayolingana	Layt mana d-shawya
+No Units	No Units	Sin unidades	Sem unidades	Bila vipimo	D-la mshuhatha
+No units	No units	Sin unidades	Sem unidades	Bila vipimo	D-la mshuhatha
+None	None	Ninguno	Nenhum	Hakuna	Layt
+Normal constraints only	Normal constraints only	Solo restricciones normales	Apenas restrições normais	Vizuizi vya kawaida tu	Ḥuqqe ʿyadaye balḥod
+Nothing	Nothing	Nada	Nada	Hakuna kitu	Layt mendem
+Nothing is added to the collection: the mesh itself is changed	Nothing is added to the collection: the mesh itself is changed	No se añade nada a la colección: se cambia la propia malla	Nada é adicionado à coleção: a própria malha é alterada	Hakuna kinachoongezwa kwenye mkusanyiko: matundu yenyewe hubadilishwa	Layt mendem mettawsap l-knushya: mesh baphsheh mshaḥlep
+Nothing to trim here	Nothing to trim here	Nada que recortar aquí	Nada para aparar aqui	Hakuna cha kupunguza hapa	Layt mendem l-psaqa hrka
+Number of points	Number of points	Número de puntos	Número de pontos	Idadi ya nukta	Menyana d-nuqze
+Object Center Array	Object Center Array	Array con el objeto como centro	Array com o objeto como centro	Mpangilio wa katikati ya kitu	Sidra b-mṣaʿta d-ṣebwta
+Object Mode	Object Mode	Modo objeto	Modo objeto	Hali ya kitu	Zna d-ṣebwta
+Objetos de la misma colección	Objects of the same collection	Objetos de la misma colección	Objetos da mesma coleção	Vitu vya mkusanyiko ule ule	Ṣebwatha d-ḥda knushya
+Offset	Offset	Desfase	Deslocamento	Usogezaji	Ṣlayta
+Offset distance	Offset distance	Distancia de desfase	Distância de deslocamento	Umbali wa usogezaji	Rḥiqutha d-ṣlayta
+Offset too large	Offset too large	Desfase demasiado grande	Deslocamento grande demais	Usogezaji ni mkubwa mno	Ṣlayta rabta yattir
+Offset too large for this curve	Offset too large for this curve	Desfase demasiado grande para esta curva	Deslocamento grande demais para esta curva	Usogezaji ni mkubwa mno kwa mkunjo huu	Ṣlayta rabta l-kpipa hade
+Offset too large for this shape	Offset too large for this shape	Desfase demasiado grande para esta forma	Deslocamento grande demais para esta forma	Usogezaji ni mkubwa mno kwa umbo hili	Ṣlayta rabta l-dmuta hade
+Offset: click a line, arc, circle or a connected chain	Offset: click a line, arc, circle or a connected chain	Desfase: clic en una línea, arco, círculo o una cadena unida	Deslocamento: clique em uma linha, arco, círculo ou cadeia ligada	Usogezaji: bofya mstari, tao, duara au mnyororo uliounganishwa	Ṣlayta: qush sarta, qeshta, ḥudra aw shalshlta nqipta
+On a circle you pick	On a circle you pick	En un círculo que eliges	Em um círculo que você escolhe	Kwenye duara unayochagua	ʿAl ḥudra d-gabet
+On a spline you pick (Fit or Control Point), ends included	On a spline you pick (Fit or Control Point), ends included	En una spline que eliges (Fit o Control Point), extremos incluidos	Em uma spline que você escolhe (Fit ou Control Point), pontas incluídas	Kwenye spline unayochagua (Fit au Control Point), ncha zikijumuishwa	ʿAl spline d-gabet (Fit aw Control Point), ʿam ḥarwatha
+On an arc you pick, ends included	On an arc you pick, ends included	En un arco que eliges, extremos incluidos	Em um arco que você escolhe, pontas incluídas	Kwenye tao unalochagua, ncha zikijumuishwa	ʿAl qeshta d-gabet, ʿam ḥarwatha
+On an ellipse you pick	On an ellipse you pick	En una elipse que eliges	Em uma elipse que você escolhe	Kwenye duaradufu unayochagua	ʿAl ellipse d-gabet
+One smooth curve, kept as true curves	One smooth curve, kept as true curves	Una curva suave, conservada como curva real	Uma curva suave, mantida como curva real	Mkunjo mmoja laini, unahifadhiwa kama mkunjo halisi	Ḥda kpipa nimta, nṭirta ayk kpipa sharirta
+Only change how lengths are shown. Unit Scale is left alone, so every object keeps its real-world size	Only change how lengths are shown. Unit Scale is left alone, so every object keeps its real-world size	Solo cambia cómo se muestran las longitudes. La escala no se toca, así cada objeto conserva su tamaño real	Só muda como os comprimentos aparecem. A escala não muda, então cada objeto mantém seu tamanho real	Hubadilisha tu jinsi urefu unavyoonyeshwa. Kipimo hakiguswi, kila kitu hubaki na ukubwa wake halisi	Balḥod mshaḥlep aykanna d-methzen urke. Mshuhta la mettqarbana, w-kul ṣebwta nṭara rabbutheh
+Opacity	Opacity	Opacidad	Opacidade	Uangavu	Kasyutha
+Operation	Operation	Operación	Operação	Operesheni	ʿBada
+Operation	Operation	Operación	Operação	Operesheni	ʿBada
+Orbit radius	Orbit radius	Radio de órbita	Raio da órbita	Nusu kipenyo cha mzunguko	Ṣemḥa d-ḥdara
+Orthographic - click for Perspective	Orthographic - click for Perspective	Ortográfica - clic para perspectiva	Ortográfica - clique para perspectiva	Orthographic - bofya kwa mtazamo	Triṣa - qush l-ḥzaya ʿumqanita
+Orthographic on Axis Views	Orthographic on Axis Views	Ortográfica en vistas de eje	Ortográfica nas vistas de eixo	Orthographic kwenye mionekano ya mhimili	Triṣa b-ḥzawatha d-ṣirta
+Overall length, then width	Overall length, then width	Largo total y luego ancho	Comprimento total e depois largura	Urefu wote, kisha upana	Urka kulah, w-batreh petya
+Overall Slot	Overall Slot	Ranura por largo total	Rasgo pelo comprimento total	Mfereji wa urefu wote	Ṣdaʿa b-urka kulah
+Padre, abuelo… hasta la raíz del activo	Parent, grandparent… up to the root of the active	Padre, abuelo… hasta la raíz del activo	Pai, avô… até a raiz do ativo	Mzazi, babu… hadi mzizi wa kilicho hai	Aba w-aba d-aba… ʿdamma l-ʿeqqara d-ʿaḅdanita
+Pan: drag	Pan: drag	Desplazar: arrastra	Deslocar: arraste	Sogeza mwonekano: buruta	Shane: ngod
+Parallel	Parallel	Paralela	Paralela	Sambamba	Shawyta
+Parametric sketch environment: face midpoints, dimensions, constraints, trim and tangents	Parametric sketch environment: face midpoints, dimensions, constraints, trim and tangents	Entorno de sketch paramétrico: puntos medios de cara, cotas, restricciones, recorte y tangentes	Ambiente de sketch paramétrico: pontos médios de face, cotas, restrições, aparar e tangentes	Mazingira ya mchoro wa kigezo: nukta za kati za uso, vipimo, vizuizi, kupunguza na kugusa	Atra d-rushma: nuqze mṣaʿte, mshuhatha, ḥuqqe, psaqa w-mqarbanwatha
+Pasar a modo cara	Switch to face mode	Pasar a modo cara	Mudar para modo face	Badili kwenda hali ya uso	ʿBor l-zna d-parṣupa
+Path Array	Path Array	Array por camino	Array por caminho	Mpangilio wa njia	Sidra b-urḥa
+Patrón	Pattern	Patrón	Padrão	Mfumo	Ṭupsa
+Patrón propio	Own pattern	Patrón propio	Padrão próprio	Mfumo wako	Ṭupsa dilak
+PATTERN	PATTERN	PATRÓN	PADRÃO	MFUMO	ṬUPSA
+Perpendicular	Perpendicular	Perpendicular	Perpendicular	Wima kwa pembe	Zqifta
+Perspective - click for Orthographic	Perspective - click for Orthographic	Perspectiva - clic para ortográfica	Perspectiva - clique para ortográfica	Mtazamo - bofya kwa orthographic	Ḥzaya ʿumqanita - qush l-triṣa
+Perspective / Orthographic	Perspective / Orthographic	Perspectiva / Ortográfica	Perspectiva / Ortográfica	Mtazamo / Orthographic	Ḥzaya ʿumqanita / Triṣa
+Pick	Pick	Elegir	Escolher	Chagua	Gbi
+Pick a face (its midpoints are detected at once)	Pick a face (its midpoints are detected at once)	Elige una cara (sus puntos medios se detectan al instante)	Escolha uma face (seus pontos médios são detectados na hora)	Chagua uso (nukta zake za kati hugunduliwa mara moja)	Gbi parṣupa (nuqze mṣaʿteh mettbḥyan meḥda)
+Pick a point first, then a line	Pick a point first, then a line	Elige primero un punto, luego una línea	Escolha primeiro um ponto, depois uma linha	Chagua nukta kwanza, kisha mstari	Gbi nuqza qadmaya, w-batreh sarta
+Pick a point, a line or a circle	Pick a point, a line or a circle	Elige un punto, una línea o un círculo	Escolha um ponto, uma linha ou um círculo	Chagua nukta, mstari au duara	Gbi nuqza, sarta aw ḥudra
+Pick a second point	Pick a second point	Elige un segundo punto	Escolha um segundo ponto	Chagua nukta ya pili	Gbi nuqza tenyana
+Pick a side of a closed shape made only of lines (3 or more sides)	Pick a side of a closed shape made only of lines (3 or more sides)	Elige un lado de una forma cerrada hecha solo de líneas (3 o más lados)	Escolha um lado de uma forma fechada feita só de linhas (3 ou mais lados)	Chagua upande wa umbo lililofungwa la mistari tu (pande 3 au zaidi)	Gbi gaba d-dmuta aḥidta men sarte balḥod (3 aw yattir)
+Pick arcs made with Fillet	Pick arcs made with Fillet	Elige arcos hechos con Fillet	Escolha arcos feitos com Fillet	Chagua matao yaliyotengenezwa kwa Fillet	Gbi qeshte d-ʿbidan b-Fillet
+Pick Edge	Pick Edge	Elegir arista	Escolher aresta	Chagua ukingo	Gbi sapta
+Pick Edge Rigid	Pick Edge Rigid	Elegir arista rígida	Escolher aresta rígida	Chagua ukingo thabiti	Gbi sapta qbiʿta
+Pick Face	Pick Face	Elegir cara	Escolher face	Chagua uso	Gbi parṣupa
+Pick one - click here to go back	Pick one - click here to go back	Elige uno - clic aquí para volver	Escolha um - clique aqui para voltar	Chagua moja - bofya hapa kurudi	Gbi ḥad - qush hrka l-hpaka
+Pick the kind of selection	Pick the kind of selection	Elige el tipo de selección	Escolha o tipo de seleção	Chagua aina ya uteuzi	Gbi zna d-gbitha
+Pick two different ellipses	Pick two different ellipses	Elige dos elipses distintas	Escolha duas elipses diferentes	Chagua duaradufu mbili tofauti	Gbi tarten ellipse prishan
+Pick two different lines	Pick two different lines	Elige dos líneas distintas	Escolha duas linhas diferentes	Chagua mistari miwili tofauti	Gbi tarten sarte prishan
+Pick two different points	Pick two different points	Elige dos puntos distintos	Escolha dois pontos diferentes	Chagua nukta mbili tofauti	Gbi tarten nuqze prishan
+Pick two lines, two circles/arcs or two ellipses	Pick two lines, two circles/arcs or two ellipses	Elige dos líneas, dos círculos/arcos o dos elipses	Escolha duas linhas, dois círculos/arcos ou duas elipses	Chagua mistari miwili, duara/matao mawili au duaradufu mbili	Gbi tarten sarte, tarten ḥudre/qeshte aw tarten ellipse
+Pick Vertex	Pick Vertex	Elegir vértice	Escolher vértice	Chagua kipeo	Gbi rysha
+Pick Vertex Rigid	Pick Vertex Rigid	Elegir vértice rígido	Escolher vértice rígido	Chagua kipeo thabiti	Gbi rysha qbiʿa
+Plane	Plane	Plano	Plano	Bapa	Pshiṭa
+Plane XY	Plane XY	Plano XY	Plano XY	Bapa XY	Pshiṭa XY
+Plane XZ	Plane XZ	Plano XZ	Plano XZ	Bapa XZ	Pshiṭa XZ
+Plane YZ	Plane YZ	Plano YZ	Plano YZ	Bapa YZ	Pshiṭa YZ
+Point	Point	Punto	Ponto	Nukta	Nuqza
+Point at the middle of a line	Point at the middle of a line	Punto en el medio de una línea	Ponto no meio de uma linha	Nukta katikati ya mstari	Nuqza b-mṣaʿta d-sarta
+Point Center Array	Point Center Array	Array con punto como centro	Array com ponto como centro	Mpangilio wa nukta ya katikati	Sidra b-nuqza mṣaʿta
+Point on circle	Point on circle	Punto en círculo	Ponto no círculo	Nukta kwenye duara	Nuqza ʿal ḥudra
+Point on line / spline	Point on line / spline	Punto en línea / spline	Ponto na linha / spline	Nukta kwenye mstari / spline	Nuqza ʿal sarta / spline
+Point to move	Point to move	Punto a mover	Ponto a mover	Nukta ya kusogeza	Nuqza l-mshaneyu
+Points and segments, ready for meshes	Points and segments, ready for meshes	Puntos y segmentos, listos para mallas	Pontos e segmentos, prontos para malhas	Nukta na vipande, tayari kwa matundu	Nuqze w-pelge, ṭyibe l-mesh
+Points and straight segments, ready for meshes	Points and straight segments, ready for meshes	Puntos y segmentos rectos, listos para mallas	Pontos e segmentos retos, prontos para malhas	Nukta na vipande vilivyonyooka, tayari kwa matundu	Nuqze w-pelge triṣe, ṭyibe l-mesh
+Points Array	Points Array	Array por puntos	Array por pontos	Mpangilio wa nukta	Sidra b-nuqze
+Polygon	Polygon	Polígono	Polígono	Poligoni	Poligon
+Polygon by Side	Polygon by Side	Polígono por lado	Polígono por lado	Poligoni kwa upande	Poligon b-gaba
+Polygon Sides	Polygon Sides	Lados del polígono	Lados do polígono	Pande za poligoni	Gabbe d-poligon
+Previsualizar al pasar el cursor	Preview on hover	Previsualizar al pasar el cursor	Pré-visualizar ao passar o cursor	Hakiki kipanya kikipita	Ḥzi kad ʿabra ʿuqbra
+Project	Project	Proyectar	Projetar	Onyesha juu	Armi
+Project the plane in another direction:	Project the plane in another direction:	Proyectar el plano en otra dirección:	Projetar o plano em outra direção:	Onyesha bapa kwa mwelekeo mwingine:	Armi pshiṭa l-urḥa ḥreta:
+Pulsa Analizar o abre el radial (A)	Press Analyze or open the radial (A)	Pulsa Analizar o abre el radial (A)	Pressione Analisar ou abra o radial (A)	Bonyeza Chambua au fungua menyu ya duara (A)	Dush Bḥi aw ptaḥ radial (A)
+Quad Sectors	Quad Sectors	Sectores en cuadriláteros	Setores em quadriláteros	Sekta za pembe nne	Pelge murabbʿe
+Quadrant Array	Quadrant Array	Array por cuadrantes	Array por quadrantes	Mpangilio wa robo	Sidra b-rubʿe
+Quick, for simple shapes	Quick, for simple shapes	Rápido, para formas simples	Rápido, para formas simples	Haraka, kwa maumbo rahisi	Qalil, l-dmawatha pshiṭatha
+Quitar	Remove	Quitar	Remover	Ondoa	Shqol
+Radial menu	Radial menu	Menú radial	Menu radial	Menyu ya duara	Radial
+Radial selector	Radial selector	Selector radial	Seletor radial	Kichaguzi cha duara	Gabaya ḥudraya
+Radial selector (Select KMP)	Radial selector (Select KMP)	Selector radial (Select KMP)	Seletor radial (Select KMP)	Kichaguzi cha duara (Select KMP)	Gabaya ḥudraya (Select KMP)
+Radio del menú (px)	Menu radius (px)	Radio del menú (px)	Raio do menu (px)	Nusu kipenyo cha menyu (px)	Ṣemḥa d-radial (px)
+Radio máx. de fillet	Max. fillet radius	Radio máx. de fillet	Raio máx. do fillet	Nusu kipenyo kubwa cha fillet	Ṣemḥa rabba d-fillet
+Radius	Radius	Radio	Raio	Nusu kipenyo	Ṣemḥa
+Radius Dimension	Radius Dimension	Cota de radio	Cota de raio	Kipimo cha nusu kipenyo	Mshuhta d-ṣemḥa
+Recorrer rasgos	Step through features	Recorrer rasgos	Percorrer detalhes	Pitia vipengele	Hlok b-ṣurathe
+Rect.	Rect.	Rect.	Ret.	Mstatili	Murab.
+Rect. Pattern	Rect. Pattern	Patrón rect.	Padrão ret.	Mfumo wa mstatili	Ṭupsa murabbʿa
+Rectangle	Rectangle	Rectángulo	Retângulo	Mstatili	Murabbaʿ
+Redo	Redo	Rehacer	Refazer	Rudia	Tub ʿbed
+Reemplazar	Replace	Reemplazar	Substituir	Badilisha	Shaḥlep
+REFERENCE	REFERENCE	REFERENCIA	REFERÊNCIA	REJEA	ṢURTHA
+Regular Polygon	Regular Polygon	Polígono regular	Polígono regular	Poligoni sawia	Poligon trisa
+Release over a type - click here to close	Release over a type - click here to close	Suelta sobre un tipo - clic aquí para cerrar	Solte sobre um tipo - clique aqui para fechar	Achilia juu ya aina - bofya hapa kufunga	Shboq ʿal zna - qush hrka l-meḥad
+Remove a chamfer	Remove a chamfer	Quitar un chaflán	Remover um chanfro	Ondoa chamfer	Shqol chamfer
+Remove a fillet	Remove a fillet	Quitar un fillet	Remover um fillet	Ondoa fillet	Shqol fillet
+Remove Cutter	Remove Cutter	Quitar cortador	Remover cortador	Ondoa kikataji	Shqol pasoqa
+Remove Plane	Remove Plane	Quitar plano	Remover plano	Ondoa bapa	Shqol pshiṭa
+Resolution	Resolution	Resolución	Resolução	Ubora	Prishutha
+Right click: radial menu   Esc: close   Delete: remove	Right click: radial menu   Esc: close   Delete: remove	Clic derecho: menú radial   Esc: cerrar   Supr: borrar	Clique direito: menu radial   Esc: fechar   Delete: excluir	Bofya kulia: menyu ya duara   Esc: funga   Delete: futa	Qushta d-yamina: radial   Esc: aḥod   Delete: shqol
+Ring spacing	Ring spacing	Separación entre anillos	Espaçamento dos anéis	Nafasi ya pete	Rḥiqutha d-ʿezqatha
+Rings	Rings	Anillos	Anéis	Pete	ʿEzqatha
+Rotate	Rotate	Rotar	Rotacionar	Zungusha	Hpok
+Rotate each copy	Rotate each copy	Rotar cada copia	Rotacionar cada cópia	Zungusha kila nakala	Hpok kul pḥmta
+Rotation point	Rotation point	Punto de rotación	Ponto de rotação	Nukta ya mzunguko	Nuqza d-hpakha
+Round a corner with an arc	Round a corner with an arc	Redondear una esquina con un arco	Arredondar um canto com um arco	Zungusha kona kwa tao	Ḥdor zawita b-qeshta
+Rueda: expande o encoge la selección	Wheel: grows or shrinks the selection	Rueda: expande o encoge la selección	Roda: expande ou encolhe a seleção	Gurudumu: hukuza au hupunguza uteuzi	Gigla: mrabbya aw mzaʿra gbitha
+Ruta	Path	Ruta	Caminho	Njia	Urḥa
+Ruta más corta entre los dos últimos elegidos	Shortest path between the last two picked	Ruta más corta entre los dos últimos elegidos	Caminho mais curto entre os dois últimos escolhidos	Njia fupi zaidi kati ya mbili za mwisho	Urḥa karya bayni tarten ḥarayatha
+Same length or radius	Same length or radius	Misma longitud o radio	Mesmo comprimento ou raio	Urefu au nusu kipenyo sawa	Ḥda urka aw ṣemḥa
+Scale	Scale	Escalar	Escalar	Badilisha ukubwa	Mshuh
+Scale Grid Cell	Scale Grid Cell	Escalar celda de rejilla	Escalar célula da grade	Kuza kisanduku cha gridi	Mshuh beta d-sbakta
+Search Tool	Search Tool	Buscar herramienta	Buscar ferramenta	Tafuta zana	Bʿi mana
+Search tool	Search tool	Buscar herramienta	Buscar ferramenta	Tafuta zana	Bʿi mana
+Segments	Segments	Segmentos	Segmentos	Vipande	Pelge
+Segments never change radius, center or angles.	Segments never change radius, center or angles.	Los segmentos nunca cambian radio, centro ni ángulos.	Os segmentos nunca mudam raio, centro ou ângulos.	Vipande havibadilishi nusu kipenyo, katikati wala pembe.	Pelge la mshaḥlpin ṣemḥa, mṣaʿta aw zawyatha.
+Selecciona	Select	Selecciona	Seleciona	Chagua	Gbi
+Selecciona primero una cara de un rasgo	First select a face of a feature	Selecciona primero una cara de un rasgo	Selecione primeiro uma face de um detalhe	Chagua kwanza uso wa kipengele	Gbi qadmaya parṣupa d-ṣurtha
+Selecciona todo o nada	Selects all or nothing	Selecciona todo o nada	Seleciona tudo ou nada	Huchagua vyote au hakuna	Gabe kul aw layt
+Seleccionar rasgos	Select features	Seleccionar rasgos	Selecionar detalhes	Chagua vipengele	Gbi ṣurathe
+Seleccionar similares	Select similar	Seleccionar similares	Selecionar semelhantes	Chagua vinavyofanana	Gbi dmayye
+Seleccionar todo	Select all	Seleccionar todo	Selecionar tudo	Chagua vyote	Gbi kul
+Select	Select	Seleccionar	Selecionar	Chagua	Gbi
+SELECT	SELECT	SELECCIONAR	SELECIONAR	CHAGUA	GBI
+Select (choose type)	Select (choose type)	Seleccionar (elegir tipo)	Selecionar (escolher tipo)	Chagua (chagua aina)	Gbi (gbi zna)
+Select Constraints	Select Constraints	Seleccionar restricciones	Selecionar restrições	Chagua vizuizi	Gbi ḥuqqe
+Select Dimensions	Select Dimensions	Seleccionar cotas	Selecionar cotas	Chagua vipimo	Gbi mshuhatha
+Select KMP is also installed separately: that one is used instead	Select KMP is also installed separately: that one is used instead	Select KMP también está instalado aparte: se usa ese	O Select KMP também está instalado separado: ele é usado	Select KMP pia imesakinishwa peke yake: hiyo ndiyo inatumika	Select KMP ap ittaw b-gaba: haw mettpaʿal
+Select KMP: Crecer / Reducir	Select KMP: Grow / Shrink	Select KMP: Crecer / Reducir	Select KMP: Crescer / Reduzir	Select KMP: Kuza / Punguza	Select KMP: Rbi / Zʿar
+Select KMP: error analizando	Select KMP: analysis error	Select KMP: error analizando	Select KMP: erro ao analisar	Select KMP: hitilafu ya uchambuzi	Select KMP: ṭuʿyta d-bḥaya
+Select KMP: Todo	Select KMP: All	Select KMP: Todo	Select KMP: Tudo	Select KMP: Vyote	Select KMP: Kul
+Select one circle, arc, ellipse or spline to change its segments.	Select one circle, arc, ellipse or spline to change its segments.	Selecciona un círculo, arco, elipse o spline para cambiar sus segmentos.	Selecione um círculo, arco, elipse ou spline para mudar seus segmentos.	Chagua duara, tao, duaradufu au spline kubadilisha vipande vyake.	Gbi ḥudra, qeshta, ellipse aw spline l-shaḥlapu pelgeh.
+Select Special	Select Special	Seleccionar especiales	Selecionar especiais	Chagua maalum	Gbi yḥidaye
+Select Special Constraints	Select Special Constraints	Seleccionar restricciones especiales	Selecionar restrições especiais	Chagua vizuizi maalum	Gbi ḥuqqe yḥidaye
+Selected curve segments	Selected curve segments	Segmentos de la curva seleccionada	Segmentos da curva selecionada	Vipande vya mkunjo uliochaguliwa	Pelge d-kpipa gbitha
+Selector radial KMP	KMP radial selector	Selector radial KMP	Seletor radial KMP	Kichaguzi cha duara KMP	Gabaya ḥudraya KMP
+Selector settings	Selector settings	Ajustes del selector	Ajustes do seletor	Mipangilio ya kichaguzi	Tuqane d-gabaya
+Set Units	Set Units	Fijar unidades	Definir unidades	Weka vipimo	Sim mshuhatha
+Set View	Set View	Fijar vista	Definir vista	Weka mwonekano	Sim hzaya
+Shallow recess	Shallow recess	Rebaje poco profundo	Rebaixo raso	Mbonyeo mfupi	Ḥpirta qalilta
+Shallow recess with the chosen depth	Shallow recess with the chosen depth	Rebaje poco profundo con la profundidad elegida	Rebaixo raso com a profundidade escolhida	Mbonyeo mfupi kwa kina kilichochaguliwa	Ḥpirta qalilta b-ʿumqa gbita
+Shape added as new faces	Shape added as new faces	Forma añadida como caras nuevas	Forma adicionada como novas faces	Umbo limeongezwa kama nyuso mpya	Dmuta mettawspa ayk parṣupe ḥdatte
+Shape cut into the face	Shape cut into the face	Forma cortada en la cara	Forma cortada na face	Umbo limekatwa ndani ya uso	Dmuta psiqta b-parṣupa
+Shapes and points	Shapes and points	Formas y puntos	Formas e pontos	Maumbo na nukta	Dmawatha w-nuqze
+Share the same center	Share the same center	Compartir el mismo centro	Compartilhar o mesmo centro	Shiriki katikati moja	Ḥda mṣaʿta
+Shift añade · Ctrl quita	Shift adds · Ctrl removes	Shift añade · Ctrl quita	Shift adiciona · Ctrl remove	Shift huongeza · Ctrl huondoa	Shift mawsep · Ctrl shaqel
+Show / Hide	Show / Hide	Mostrar / Ocultar	Mostrar / Ocultar	Onyesha / Ficha	Ḥawi / Ṭashi
+Show Button Names	Show Button Names	Mostrar nombres de botones	Mostrar nomes dos botões	Onyesha majina ya vitufe	Ḥawi shmahe d-qurṭe
+Show Cutter	Show Cutter	Mostrar cortador	Mostrar cortador	Onyesha kikataji	Ḥawi pasoqa
+Show Face Midpoints	Show Face Midpoints	Mostrar puntos medios de cara	Mostrar pontos médios da face	Onyesha nukta za kati za uso	Ḥawi nuqze mṣaʿte d-parṣupa
+Show Navigation Bar	Show Navigation Bar	Mostrar barra de navegación	Mostrar barra de navegação	Onyesha upau wa urambazaji	Ḥawi sharbiṭa d-hlakha
+Side A and side B must have the same kinds of shapes, drawn in the same order	Side A and side B must have the same kinds of shapes, drawn in the same order	El lado A y el lado B deben tener las mismas formas, dibujadas en el mismo orden	O lado A e o lado B devem ter as mesmas formas, desenhadas na mesma ordem	Upande A na upande B lazima ziwe na maumbo yale yale, yaliyochorwa kwa mpangilio ule ule	Gaba A w-gaba B wale d-nehwyan ḥda dmawatha, b-ḥda ṭaksa
+Sidebar panel	Sidebar panel	Panel lateral	Painel lateral	Paneli ya pembeni	Pinqita d-gaba
+Sides	Sides	Lados	Lados	Pande	Gabbe
+Similares	Similar	Similares	Semelhantes	Vinavyofanana	Dmayye
+Size	Size	Tamaño	Tamanho	Ukubwa	Rabbutha
+Sketch	Sketch	Sketch	Sketch	Mchoro	Rushma
+Sketch Continuous	Sketch Continuous	Sketch continuo	Sketch contínuo	Mchoro endelevu	Rushma amina
+Sketch Dimension	Sketch Dimension	Cota de sketch	Cota de sketch	Kipimo cha mchoro	Mshuhta d-rushma
+Sketch Discrete	Sketch Discrete	Sketch discreto	Sketch discreto	Mchoro wa vipande	Rushma prisha
+Sketch Mode	Sketch Mode	Modo de sketch	Modo de sketch	Hali ya mchoro	Zna d-rushma
+Sketch object	Sketch object	Objeto sketch	Objeto sketch	Kitu cha mchoro	Ṣebwta d-rushma
+Sketch Options	Sketch Options	Opciones de sketch	Opções de sketch	Machaguo ya mchoro	Gbayatha d-rushma
+Sketch Plane	Sketch Plane	Plano del sketch	Plano do sketch	Bapa la mchoro	Pshiṭa d-rushma
+Sketch type ring (Discrete / Continuous)	Sketch type ring (Discrete / Continuous)	Anillo de tipo de sketch (Discreto / Continuo)	Anel de tipo de sketch (Discreto / Contínuo)	Pete ya aina ya mchoro (Vipande / Endelevu)	ʿEzqta d-zna d-rushma (Prisha / Amina)
+Sketches	Sketches	Sketches	Sketches	Michoro	Rushme
+Slice	Slice	Cortar en dos	Fatiar	Pasua	Pelga
+Slot	Slot	Ranura	Rasgo	Mfereji	Ṣdaʿa
+Slower, robust	Slower, robust	Más lento, robusto	Mais lento, robusto	Polepole, imara	Mettaʿkab, ḥsina
+Smart Dimension	Smart Dimension	Cota inteligente	Cota inteligente	Kipimo mahiri	Mshuhta ḥakkimta
+Smooth Blender curve	Smooth Blender curve	Curva suave de Blender	Curva suave do Blender	Mkunjo laini wa Blender	Kpipa nimta d-Blender
+Smooth contact between curves	Smooth contact between curves	Contacto suave entre curvas	Contato suave entre curvas	Mguso laini kati ya mikunjo	Qurbana nima bayni kpipe
+Snap to Grid	Snap to Grid	Ajustar a rejilla	Ajustar à grade	Shika gridi	Qbaʿ l-sbakta
+Solver	Solver	Solucionador	Solucionador	Kitatuzi	Shrayta
+Spacing	Spacing	Separación	Espaçamento	Nafasi	Rḥiqutha
+Spacing X	Spacing X	Separación X	Espaçamento X	Nafasi X	Rḥiqutha X
+Spacing Y	Spacing Y	Separación Y	Espaçamento Y	Nafasi Y	Rḥiqutha Y
+Spec.	Spec.	Espec.	Espec.	Maalum	Yḥid.
+Spin per copy	Spin per copy	Giro por copia	Giro por cópia	Mzunguko kwa kila nakala	Hpakha l-kul pḥmta
+Spline Array	Spline Array	Array por spline	Array por spline	Mpangilio wa spline	Sidra b-spline
+Spline length	Spline length	Longitud de spline	Comprimento da spline	Urefu wa spline	Urka d-spline
+Standing, facing front	Standing, facing front	De pie, mirando al frente	Em pé, de frente	Wima, ikitazama mbele	Qayma, lqubal qdam
+Standing, facing side	Standing, facing side	De pie, mirando al lado	Em pé, de lado	Wima, ikitazama upande	Qayma, lqubal gaba
+Start angle	Start angle	Ángulo inicial	Ângulo inicial	Pembe ya mwanzo	Zawita d-shurraya
+Start Sketch	Start Sketch	Empezar sketch	Começar sketch	Anza mchoro	Shari rushma
+Start, end, arc point, then width	Start, end, arc point, then width	Inicio, fin, punto del arco y ancho	Início, fim, ponto do arco e largura	Mwanzo, mwisho, nukta ya tao, kisha upana	Shurraya, ḥarta, nuqza d-qeshta, w-petya
+Starts tangent at a line/arc end and follows the cursor	Starts tangent at a line/arc end and follows the cursor	Empieza tangente en el extremo de una línea/arco y sigue al cursor	Começa tangente na ponta de uma linha/arco e segue o cursor	Huanza ikigusa mwisho wa mstari/tao na kufuata kipanya	Share mqarbanita b-ḥarta d-sarta/qeshta w-azel batar ʿuqbra
+Subdivisions	Subdivisions	Subdivisiones	Subdivisões	Migawanyiko	Pullage
+Subtract the shape	Subtract the shape	Restar la forma	Subtrair a forma	Toa umbo	Bṣar dmuta
+Subtract the shape from the mesh	Subtract the shape from the mesh	Restar la forma de la malla	Subtrair a forma da malha	Toa umbo kutoka matundu	Bṣar dmuta men mesh
+Superficies curvas	Curved surfaces	Superficies curvas	Superfícies curvas	Nyuso zilizopinda	ʿEli kpipe
+Switch units	Switch units	Cambiar unidades	Mudar unidades	Badilisha vipimo	Shaḥlep mshuhatha
+Sync	Sync	Sincronizar	Sincronizar	Linganisha	Shawi
+Sync language with Orbit Gizmo Cube	Sync language with Orbit Gizmo Cube	Sincronizar idioma con Orbit Gizmo Cube	Sincronizar idioma com Orbit Gizmo Cube	Linganisha lugha na Orbit Gizmo Cube	Shawi leshana ʿam Orbit Gizmo Cube
+Sync language with Sketch KMP	Sync language with Sketch KMP	Sincronizar idioma con Sketch KMP	Sincronizar idioma com Sketch KMP	Linganisha lugha na Sketch KMP	Shawi leshana ʿam Sketch KMP
+Sync theme with Orbit Gizmo Cube	Sync theme with Orbit Gizmo Cube	Sincronizar tema con Orbit Gizmo Cube	Sincronizar tema com Orbit Gizmo Cube	Linganisha mandhari na Orbit Gizmo Cube	Shawi ṭeksa ʿam Orbit Gizmo Cube
+Sync theme with Sketch KMP	Sync theme with Sketch KMP	Sincronizar tema con Sketch KMP	Sincronizar tema com Sketch KMP	Linganisha mandhari na Sketch KMP	Shawi ṭeksa ʿam Sketch KMP
+Synchronization	Synchronization	Sincronización	Sincronização	Ulinganifu	Shwayutha
+Tab never switches modes while a sketch is open. Ctrl+Z / Ctrl+Shift+Z undo and redo inside the sketch.	Tab never switches modes while a sketch is open. Ctrl+Z / Ctrl+Shift+Z undo and redo inside the sketch.	Tab nunca cambia de modo con un sketch abierto. Ctrl+Z / Ctrl+Shift+Z deshacen y rehacen dentro del sketch.	Tab nunca muda de modo com um sketch aberto. Ctrl+Z / Ctrl+Shift+Z desfazem e refazem dentro do sketch.	Tab haibadilishi hali mchoro ukiwa wazi. Ctrl+Z / Ctrl+Shift+Z hutendua na kurudia ndani ya mchoro.	Tab la mshaḥlep zna kad rushma ptiḥ. Ctrl+Z / Ctrl+Shift+Z shran w-tubin b-gaw rushma.
+Tab: next measurement   Ctrl+Z / Ctrl+Shift+Z: undo / redo	Tab: next measurement   Ctrl+Z / Ctrl+Shift+Z: undo / redo	Tab: siguiente medida   Ctrl+Z / Ctrl+Shift+Z: deshacer / rehacer	Tab: próxima medida   Ctrl+Z / Ctrl+Shift+Z: desfazer / refazer	Tab: kipimo kifuatacho   Ctrl+Z / Ctrl+Shift+Z: tendua / rudia	Tab: mshuhta d-batreh   Ctrl+Z / Ctrl+Shift+Z: shre / tub ʿbed
+Tamaño de icono (px)	Icon size (px)	Tamaño de icono (px)	Tamanho do ícone (px)	Ukubwa wa aikoni (px)	Rabbutha d-ṣalma (px)
+Tangent	Tangent	Tangente	Tangente	Mguso	Mqarbanita
+Tangent Arc	Tangent Arc	Arco tangente	Arco tangente	Tao linalogusa	Qeshta mqarbanita
+Tangent Line	Tangent Line	Línea tangente	Linha tangente	Mstari unaogusa	Sarta mqarbanita
+Tangent needs at least one circle or arc	Tangent needs at least one circle or arc	Tangente necesita al menos un círculo o arco	Tangente precisa de pelo menos um círculo ou arco	Mguso unahitaji angalau duara au tao moja	Mqarbanita sniqa l-ḥudra aw qeshta
+Tangent to circles / arcs	Tangent to circles / arcs	Tangente a círculos / arcos	Tangente a círculos / arcos	Inagusa duara / matao	Mqarbanita l-ḥudre / qeshte
+That polygon is already regular	That polygon is already regular	Ese polígono ya es regular	Esse polígono já é regular	Poligoni hiyo tayari ni sawia	Poligon hana kbar trisa
+The center of the object goes along the path	The center of the object goes along the path	El centro del objeto va por el camino	O centro do objeto segue o caminho	Katikati ya kitu hufuata njia	Mṣaʿta d-ṣebwta azla ʿal urḥa
+The center of the object goes on every spot	The center of the object goes on every spot	El centro del objeto va en cada punto	O centro do objeto vai em cada ponto	Katikati ya kitu huenda kila sehemu	Mṣaʿta d-ṣebwta azla l-kul dukta
+The curve passes through every point you click	The curve passes through every point you click	La curva pasa por cada punto que pulsas	A curva passa por cada ponto que você clica	Mkunjo hupita kila nukta unayobofya	Kpipa ʿabra b-kul nuqza d-qashet
+The object itself is the center: copies in a ring around it	The object itself is the center: copies in a ring around it	El objeto es el centro: copias en anillo a su alrededor	O objeto é o centro: cópias em anel ao redor	Kitu chenyewe ni katikati: nakala kwa pete kukizunguka	Ṣebwta hi mṣaʿta: pḥmathe b-ʿezqta hdhareh
+The object stays in the middle; copies go around it	The object stays in the middle; copies go around it	El objeto queda en medio; las copias lo rodean	O objeto fica no meio; as cópias o rodeiam	Kitu hubaki katikati; nakala hukizunguka	Ṣebwta pyasha b-mṣaʿta; pḥmathe hdhareh
+The original in the middle, copies on both sides in X and Y	The original in the middle, copies on both sides in X and Y	El original en medio, copias a ambos lados en X e Y	O original no meio, cópias dos dois lados em X e Y	Asili katikati, nakala pande zote mbili kwa X na Y	Rishaya b-mṣaʿta, pḥmathe b-tarten gabbe b-X w-Y
+The original is at the start of the line	The original is at the start of the line	El original está al inicio de la línea	O original está no início da linha	Asili iko mwanzoni mwa mstari	Rishaya b-shurraya d-sarta
+The previous PNG icons, without animation	The previous PNG icons, without animation	Los iconos PNG anteriores, sin animación	Os ícones PNG anteriores, sem animação	Aikoni za PNG za awali, bila mhuisho	Ṣalme PNG qadmaye, d-la zawʿa
+The selected object has no cuts yet (make one with Boolean modes)	The selected object has no cuts yet (make one with Boolean modes)	El objeto seleccionado aún no tiene cortes (haz uno con Modos booleanos)	O objeto selecionado ainda não tem cortes (faça um com Modos booleanos)	Kitu kilichochaguliwa bado hakina mikato (tengeneza kwa Njia za Boolean)	Ṣebwta gbitha ʿdakkel layt lah psaqe (ʿbed b-Zne d-Boolean)
+The two sides have different corners (one has a fillet / chamfer or lines the other lacks)	The two sides have different corners (one has a fillet / chamfer or lines the other lacks)	Los dos lados tienen esquinas distintas (uno tiene un fillet / chaflán o líneas que el otro no)	Os dois lados têm cantos diferentes (um tem um fillet / chanfro ou linhas que o outro não tem)	Pande mbili zina kona tofauti (moja ina fillet / chamfer au mistari ambayo nyingine haina)	Tarten gabbe zawyatha prishan (ḥad it leh fillet / chamfer aw sarte d-layt l-ḥreta)
+The type comes from what you click	The type comes from what you click	El tipo sale de lo que pulsas	O tipo vem do que você clica	Aina hutoka kwa unachobofya	Zna npheq men mendem d-qashet
+Theme	Theme	Tema	Tema	Mandhari	Ṭeksa
+Theme accent	Theme accent	Acento del tema	Destaque do tema	Rangi kuu ya mandhari	Gawna d-ṭeksa
+Themes	Themes	Temas	Temas	Mandhari	Ṭekse
+Those fillets already share the same radius	Those fillets already share the same radius	Esos fillets ya comparten el mismo radio	Esses fillets já compartilham o mesmo raio	Fillet hizo tayari zina nusu kipenyo sawa	Fillete hallen kbar ḥda ṣemḥa
+Thou	Thou	Milésimas de pulgada	Milésimos de polegada	Elfu ya inchi	Alpa d-ṣbaʿa
+Three point	Three point	Tres puntos	Três pontos	Nukta tatu	Tlath nuqze
+Three Point Arc Slot	Three Point Arc Slot	Ranura de arco por tres puntos	Rasgo de arco por três pontos	Mfereji wa tao wa nukta tatu	Ṣdaʿa d-qeshta b-tlath nuqze
+Three point center	Three point center	Tres puntos por centro	Três pontos pelo centro	Nukta tatu za katikati	Tlath nuqze b-mṣaʿta
+Three point: start, end, then bulge	Three point: start, end, then bulge	Tres puntos: inicio, fin y curvatura	Três pontos: início, fim e curvatura	Nukta tatu: mwanzo, mwisho, kisha mpindo	Tlath nuqze: shurraya, ḥarta, w-kpipa
+Three points	Three points	Tres puntos	Três pontos	Nukta tatu	Tlath nuqze
+Tiempo de toque (s)	Tap time (s)	Tiempo de toque (s)	Tempo de toque (s)	Muda wa kugusa (s)	Zabna d-qushta (s)
+Tilt around N (Z)	Tilt around N (Z)	Inclinar en N (Z)	Inclinar em N (Z)	Inamisha kwenye N (Z)	Ṣli ʿal N (Z)
+Tilt around U	Tilt around U	Inclinar en U	Inclinar em U	Inamisha kwenye U	Ṣli ʿal U
+Tilt around V	Tilt around V	Inclinar en V	Inclinar em V	Inamisha kwenye V	Ṣli ʿal V
+Toda la isla conectada	The whole connected island	Toda la isla conectada	Toda a ilha conectada	Kisiwa chote kilichounganishwa	Kulah gazarta nqipta
+Todas	All	Todas	Todas	Zote	Kulhen
+Todas las direcciones a la vez	All directions at once	Todas las direcciones a la vez	Todas as direções de uma vez	Mielekeo yote kwa pamoja	Kulhen urḥatha b-ḥda zabna
+Todo / Nada	All / None	Todo / Nada	Tudo / Nada	Vyote / Hakuna	Kul / Layt
+Tolerancia de similares	Similar tolerance	Tolerancia de similares	Tolerância de semelhantes	Uvumilivu wa vinavyofanana	Msaybranutha d-dmayye
+Tools	Tools	Herramientas	Ferramentas	Zana	Mane
+Toque rápido de A	Quick tap of A	Toque rápido de A	Toque rápido de A	Kugusa A haraka	Qushta qalilta d-A
+Trim	Trim	Recortar	Aparar	Punguza	Psoq
+Trim Construction	Trim Construction	Recortar a construcción	Aparar para construção	Punguza kuwa ujenzi	Psoq l-bnyana
+True distance / length of a line	True distance / length of a line	Distancia real / longitud de una línea	Distância real / comprimento de uma linha	Umbali halisi / urefu wa mstari	Rḥiqutha sharirta / urka d-sarta
+True smooth curves, kept as one	True smooth curves, kept as one	Curvas suaves reales, conservadas como una	Curvas suaves reais, mantidas como uma	Mikunjo laini halisi, inahifadhiwa kama mmoja	Kpipe nime sharire, nṭire ayk ḥda
+Turn the piece into construction instead of deleting it	Turn the piece into construction instead of deleting it	Convertir el trozo en construcción en vez de borrarlo	Transformar o pedaço em construção em vez de excluí-lo	Geuza kipande kuwa ujenzi badala ya kukifuta	Hpok pelga l-bnyana w-la tshqleh
+Two end centers, then width	Two end centers, then width	Dos centros de los extremos y luego ancho	Dois centros das pontas e depois largura	Katikati mbili za ncha, kisha upana	Tarten mṣaʿte d-ḥarwatha, w-batreh petya
+Two lines at 90°	Two lines at 90°	Dos líneas a 90°	Duas linhas a 90°	Mistari miwili kwa 90°	Tarten sarte b-90°
+Two lines in the same direction	Two lines in the same direction	Dos líneas en la misma dirección	Duas linhas na mesma direção	Mistari miwili mwelekeo mmoja	Tarten sarte b-ḥda urḥa
+Two lines on the same line	Two lines on the same line	Dos líneas sobre la misma línea	Duas linhas sobre a mesma linha	Mistari miwili kwenye mstari mmoja	Tarten sarte ʿal ḥda sarta
+Two point	Two point	Dos puntos	Dois pontos	Nukta mbili	Tarten nuqze
+Two points	Two points	Dos puntos	Dois pontos	Nukta mbili	Tarten nuqze
+Two points (diameter)	Two points (diameter)	Dos puntos (diámetro)	Dois pontos (diâmetro)	Nukta mbili (kipenyo)	Tarten nuqze (qaṭra)
+Two points = one side	Two points = one side	Dos puntos = un lado	Dois pontos = um lado	Nukta mbili = upande mmoja	Tarten nuqze = ḥad gaba
+Type to find any tool	Type to find any tool	Escribe para encontrar cualquier herramienta	Digite para encontrar qualquer ferramenta	Andika kupata zana yoyote	Ktob l-meshkaḥ kul mana
+UI animations	UI animations	Animaciones de la interfaz	Animações da interface	Mihuisho ya kiolesura	Zawʿe d-parṣupa
+Unchamfer	Unchamfer	Quitar chaflán	Remover chanfro	Ondoa chamfer	Shqol chamfer
+Unchamfer: click a line made with Chamfer	Unchamfer: click a line made with Chamfer	Quitar chaflán: clic en una línea hecha con Chamfer	Remover chanfro: clique em uma linha feita com Chamfer	Ondoa chamfer: bofya mstari uliotengenezwa kwa Chamfer	Shqol chamfer: qush sarta d-ʿbida b-Chamfer
+Undo	Undo	Deshacer	Desfazer	Tendua	Shre
+Unfillet	Unfillet	Quitar fillet	Remover fillet	Ondoa fillet	Shqol fillet
+Unfillet: click an arc made with Fillet	Unfillet: click an arc made with Fillet	Quitar fillet: clic en un arco hecho con Fillet	Remover fillet: clique em um arco feito com Fillet	Ondoa fillet: bofya tao lililotengenezwa kwa Fillet	Shqol fillet: qush qeshta d-ʿbida b-Fillet
+Unfold	Unfold	Desplegar	Desdobrar	Kunjua	Prus
+Unit	Unit	Unidad	Unidade	Kipimo	Mshuhta
+Unit system: None	Unit system: None	Sistema de unidades: ninguno	Sistema de unidades: nenhum	Mfumo wa vipimo: hakuna	Ṭaksa d-mshuhatha: layt
+Units & Grid	Units & Grid	Unidades y rejilla	Unidades e grade	Vipimo na gridi	Mshuhatha w-sbakta
+Units settings unavailable	Units settings unavailable	Ajustes de unidades no disponibles	Ajustes de unidades indisponíveis	Mipangilio ya vipimo haipatikani	Tuqane d-mshuhatha layt
+Units: click to change	Units: click to change	Unidades: clic para cambiar	Unidades: clique para mudar	Vipimo: bofya kubadilisha	Mshuhatha: qush l-shaḥlapu
+Unsync	Unsync	Desincronizar	Dessincronizar	Tenganisha	Prosh
+Use A key	Use A key	Usar la tecla A	Usar a tecla A	Tumia kitufe A	Pʿol b-qurṭa A
+Use the Dimension tool to add some.	Use the Dimension tool to add some.	Usa la herramienta Cota para añadir algunas.	Use a ferramenta Cota para adicionar algumas.	Tumia zana ya Kipimo kuongeza baadhi.	Pʿol b-mana d-Mshuhta l-awsapu.
+Validate	Validate	Validar	Validar	Thibitisha	Shrir
+Value	Value	Valor	Valor	Thamani	Mnyana
+Ver a través	See through	Ver a través	Ver através	Ona kupitia	Ḥzi b-gaw
+Vertex, fixed at 45 degrees	Vertex, fixed at 45 degrees	Vértice, fijo a 45°	Vértice, fixo a 45°	Kipeo, kimewekwa kwa 45°	Rysha, qbiʿa b-45°
+Vertical	Vertical	Vertical	Vertical	Wima	Zqifa
+Vertical Dimension	Vertical Dimension	Cota vertical	Cota vertical	Kipimo cha wima	Mshuhta zqifta
+Vertical distance (two points or a line)	Vertical distance (two points or a line)	Distancia vertical (dos puntos o una línea)	Distância vertical (dois pontos ou uma linha)	Umbali wa wima (nukta mbili au mstari)	Rḥiqutha zqifta (tarten nuqze aw sarta)
+View	View	Vista	Vista	Mwonekano	Hzaya
+When Switching Units	When Switching Units	Al cambiar de unidades	Ao mudar de unidades	Unapobadilisha vipimo	Kad mshaḥlep mshuhatha
+While drawing, this key (Tab by default) cycles the measurements: length, angle, radius, width, height.	While drawing, this key (Tab by default) cycles the measurements: length, angle, radius, width, height.	Al dibujar, esta tecla (Tab por defecto) recorre las medidas: longitud, ángulo, radio, ancho, alto.	Ao desenhar, esta tecla (Tab por padrão) percorre as medidas: comprimento, ângulo, raio, largura, altura.	Unapochora, kitufe hiki (Tab kwa chaguo-msingi) hupitia vipimo: urefu, pembe, nusu kipenyo, upana, kimo.	Kad rasem, qurṭa hade (Tab b-ʿyada) hlaka b-mshuhatha: urka, zawita, ṣemḥa, petya, rawma.
+Width	Width	Ancho	Largura	Upana	Petya
+X and Y, each one toward + or - from the original	X and Y, each one toward + or - from the original	X e Y, cada uno hacia + o - desde el original	X e Y, cada um para + ou - a partir do original	X na Y, kila moja kuelekea + au - kutoka asili	X w-Y, kul ḥad l-+ aw - men rishaya
+X axis	X axis	Eje X	Eixo X	Mhimili X	Ṣirta X
+X count	X count	Cantidad X	Quantidade X	Idadi X	Menyana X
+X spacing	X spacing	Separación X	Espaçamento X	Nafasi X	Rḥiqutha X
+Y axis	Y axis	Eje Y	Eixo Y	Mhimili Y	Ṣirta Y
+Y count	Y count	Cantidad Y	Quantidade Y	Idadi Y	Menyana Y
+Y spacing	Y spacing	Separación Y	Espaçamento Y	Nafasi Y	Rḥiqutha Y
+Ya no crece más	It can't grow any more	Ya no crece más	Não cresce mais	Haiwezi kukua zaidi	La rabya yattir
+Ya no se reduce más	It can't shrink any more	Ya no se reduce más	Não encolhe mais	Haiwezi kupungua zaidi	La zaʿra yattir
+You can keep working without losing anything	You can keep working without losing anything	Puedes seguir trabajando sin perder nada	Você pode continuar trabalhando sem perder nada	Unaweza kuendelea kufanya kazi bila kupoteza chochote	Mṣet d-tamen ʿbada d-la awbdana
+Zoom: drag up / down	Zoom: drag up / down	Zoom: arrastra arriba / abajo	Zoom: arraste para cima / baixo	Kuza: buruta juu / chini	Qarreb: ngod l-ʿel / l-tḥeth
+Ángulo plano (°)	Flat angle (°)	Ángulo plano (°)	Ângulo plano (°)	Pembe bapa (°)	Zawita pshiṭta (°)
+Ángulo vivo (°)	Sharp angle (°)	Ángulo vivo (°)	Ângulo vivo (°)	Pembe kali (°)	Zawita ḥarripta (°)
