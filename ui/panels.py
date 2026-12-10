@@ -5,8 +5,8 @@
 
 from __future__ import annotations
 
-from ..i18n import UI
 import bpy
+from bpy.app.translations import pgettext_iface as iface_
 
 from ..core import constants, units
 from ..tools import grid
@@ -15,7 +15,8 @@ CATEGORY = "Orbit Gizmo Cube"
 
 
 class OGC_PT_panel(bpy.types.Panel):
-    """Panel principal del complemento en la barra lateral de la vista 3D. Muestra los controles generales para activar el cubo y ajustar su apariencia."""
+    """Orbit Gizmo Cube: show, size and behavior of the orbit gem"""
+    # Panel principal del complemento en la barra lateral de la vista 3D. Muestra los controles generales para activ
     bl_label = "Navigation"
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
@@ -24,7 +25,7 @@ class OGC_PT_panel(bpy.types.Panel):
     def draw(self, context):
         """Construye los controles del panel principal para activar el complemento y ajustar su apariencia."""
         s = getattr(context.window_manager, constants.PROP)
-        col = UI(self.layout).column()
+        col = self.layout.column()
         col.prop(s, "enabled")
         col.prop(s, "show_navbar")
         col.prop(s, "show_tooltips")
@@ -50,7 +51,8 @@ def _unit_button(row, uid, active):
 
 
 class OGC_PT_units(bpy.types.Panel):
-    """Panel de herramientas de unidades y cuadrícula. Permite cambiar la unidad de la escena, ajustar el tamaño de la cuadrícula y convertir valores de longitud."""
+    """Scene units, viewport grid and unit converter"""
+    # Panel de herramientas de unidades y cuadrícula. Permite cambiar la unidad de la escena, ajustar el tamaño de l
     bl_label = "Units & Grid"
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
@@ -58,7 +60,7 @@ class OGC_PT_units(bpy.types.Panel):
 
     def draw(self, context):
         """Construye la interfaz de unidades y cuadrícula: muestra la unidad actual, los botones de cambio, los ajustes de la cuadrícula y los resultados del conversor."""
-        layout = UI(self.layout)
+        layout = self.layout
         scene = context.scene
         us = scene.unit_settings
         u = grid.settings_for(scene)
@@ -71,15 +73,15 @@ class OGC_PT_units(bpy.types.Panel):
         box = layout.box()
         col = box.column(align=True)
         if unit:
-            col.label(text="Shown in: %s (%s)" % (units.label(unit),
-                                                  units.symbol(unit)))
-            col.label(text="Unit Scale: %s" % units.fmt(us.scale_length))
+            col.label(text=iface_("Shown in: %s (%s)") % (iface_(units.label(unit)), units.symbol(unit)),
+                      translate=False)
+            col.label(text=iface_("Unit Scale: %s") % units.fmt(us.scale_length), translate=False)
         else:
             col.label(text="Unit system: None")
         cell, fine = units.describe_grid(u.grid_step, unit,
                                          u.grid_subdivisions, us.system)
-        col.label(text="Grid cell: %s" % cell)
-        col.label(text="Finest line: %s" % fine)
+        col.label(text=iface_("Grid cell: %s") % cell, translate=False)
+        col.label(text=iface_("Finest line: %s") % fine, translate=False)
 
         ##------ CAMBIO RÁPIDO DE UNIDADES ------##
         layout.label(text="Switch units")
@@ -95,8 +97,8 @@ class OGC_PT_units(bpy.types.Panel):
         layout.label(text="Grid")
         layout.prop(u, "auto_grid")
         col = layout.column(align=True)
-        label = "Cell (%s)" % units.symbol(unit) if unit else "Cell (BU)"
-        col.prop(u, "grid_step", text=label)
+        label = iface_("Cell (%s)") % (units.symbol(unit) if unit else "BU")
+        col.prop(u, "grid_step", text=label, translate=False)
         col.prop(u, "grid_subdivisions")
         row = layout.row(align=True)
         op = row.operator("viewcube_nav.grid_step", text="\u00f710")
@@ -121,10 +123,30 @@ class OGC_PT_units(bpy.types.Panel):
             if uid == u.convert_from:
                 continue
             row = col.row(align=True)
-            row.label(text="%s %s" % (units.fmt(value), symbol))
+            row.label(text="%s %s" % (units.fmt(value), symbol), translate=False)
             op = row.operator("viewcube_nav.copy_value", text="",
                               icon='COPYDOWN')
             op.text = units.fmt(value)
 
 
-classes = (OGC_PT_panel, OGC_PT_units)
+class VIEW3D_MT_viewcube_units(bpy.types.Menu):
+    """Scene length unit"""
+    # Menú de unidades que abre el botón de la regla del gizmo (menú nativo de Blender).
+    bl_label = "Units"
+
+    def draw(self, context):
+        us = context.scene.unit_settings
+        cur = units.effective_unit(us.system, us.length_unit) or "NONE"
+        lay = self.layout
+        for uid in constants.UNIT_CHOICES:
+            icon = 'CHECKMARK' if uid == cur else 'BLANK1'
+            if uid == "NONE":
+                lay.separator()
+                lay.operator("viewcube_nav.set_units_none", text="No units", icon=icon)
+            else:
+                text = "%s (%s)" % (iface_(units.label(uid)), units.symbol(uid))
+                op = lay.operator("viewcube_nav.set_units", text=text, icon=icon, translate=False)
+                op.unit = uid
+
+
+classes = (OGC_PT_panel, OGC_PT_units, VIEW3D_MT_viewcube_units)

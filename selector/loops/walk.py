@@ -222,11 +222,11 @@ def clean_pattern(s):
 
 def describe_pattern(p):
     if p == "1":
-        return "Continuo"
+        return "Continuous"
     # forma simple 1..10..0
     k = len(p) - len(p.lstrip("1"))
     if p == "1" * k + "0" * (len(p) - k):
-        return f"{k} sí · {len(p) - k} no"
+        return f"{k} yes · {len(p) - k} no"
     return p.replace("1", "■").replace("0", "□")
 
 

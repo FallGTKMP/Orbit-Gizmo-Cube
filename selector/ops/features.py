@@ -5,13 +5,13 @@ from ..detect import cache
 from ..detect import analyzer as AZ
 from .. import prefs as P
 
-KIND_LABEL = {AZ.FILLET: "Fillets", AZ.CHAMFER: "Chaflanes", AZ.HOLE: "Agujeros",
-              AZ.BOSS: "Ejes / Bosses", AZ.PLANAR: "Caras planas", AZ.CURVED: "Superficies curvas"}
-KIND_ONE = {AZ.FILLET: "Fillet", AZ.CHAMFER: "Chaflán", AZ.HOLE: "Agujero",
-            AZ.BOSS: "Eje", AZ.PLANAR: "Cara plana", AZ.CURVED: "Curva"}
+KIND_LABEL = {AZ.FILLET: "Fillets", AZ.CHAMFER: "Chamfers", AZ.HOLE: "Holes",
+              AZ.BOSS: "Shafts / Bosses", AZ.PLANAR: "Flat faces", AZ.CURVED: "Curved surfaces"}
+KIND_ONE = {AZ.FILLET: "Fillet", AZ.CHAMFER: "Chamfer", AZ.HOLE: "Hole",
+            AZ.BOSS: "Shaft", AZ.PLANAR: "Flat face", AZ.CURVED: "Curve"}
 KIND_SHORT = {AZ.FILLET: "F", AZ.CHAMFER: "C", AZ.HOLE: "H", AZ.BOSS: "B", AZ.PLANAR: "P", AZ.CURVED: "S"}
 KIND_ITEMS = [(k, KIND_LABEL[k], "") for k in AZ.KINDS]
-MODE_ITEMS = [('SET', "Reemplazar", ""), ('ADD', "Añadir", ""), ('SUB', "Quitar", "")]
+MODE_ITEMS = [('SET', "Replace", ""), ('ADD', "Add", ""), ('SUB', "Remove", "")]
 
 _step = {}
 
@@ -30,7 +30,7 @@ def describe(context, f):
     if f.kind in (AZ.HOLE, AZ.BOSS):
         return f"Ø {fmt_len(context, 2 * f.radius)}"
     if f.kind == AZ.CHAMFER:
-        return f"ancho {fmt_len(context, f.radius)}"
+        return f"width {fmt_len(context, f.radius)}"
     if f.kind in (AZ.FILLET, AZ.CURVED):
         return f"r {fmt_len(context, f.radius)}"
     return ""
@@ -42,7 +42,7 @@ def results(context, force=False):
         try:
             out.append((o, cache.analyze(o, force)))
         except Exception as ex:  # malla rara: no tumbar la UI
-            print("Select KMP: error analizando", o.name, ex)
+            print("Select KMP: analysis error", o.name, ex)
     return out
 
 
@@ -141,8 +141,8 @@ def frame_selected(context):
 
 class OGCS_OT_select_kind(bpy.types.Operator):
     bl_idname = "ogc_select.select_kind"
-    bl_label = "Seleccionar rasgos"
-    bl_description = "Selecciona todos los rasgos de este tipo (Shift: añadir, Ctrl: quitar)"
+    bl_label = "Select features"
+    bl_description = "Select every feature of this type (Shift: add, Ctrl: remove)"
     bl_options = {'REGISTER', 'UNDO'}
 
     kind: EnumProperty(items=KIND_ITEMS)
@@ -159,7 +159,7 @@ class OGCS_OT_select_kind(bpy.types.Operator):
     def execute(self, context):
         n = select_kind(context, self.kind, self.mode)
         if n == 0:
-            self.report({'INFO'}, f"No se encontraron {KIND_LABEL[self.kind].lower()}")
+            self.report({'INFO'}, f"No {KIND_LABEL[self.kind].lower()} found")
         else:
             self.report({'INFO'}, f"{n} {KIND_LABEL[self.kind].lower()}")
         return {'FINISHED'}
@@ -167,8 +167,8 @@ class OGCS_OT_select_kind(bpy.types.Operator):
 
 class OGCS_OT_select_similar(bpy.types.Operator):
     bl_idname = "ogc_select.select_similar"
-    bl_label = "Seleccionar similares"
-    bl_description = "Selecciona los rasgos del mismo tipo y radio que los que ya tienes seleccionados"
+    bl_label = "Select similar"
+    bl_description = "Select the features with the same type and radius as the ones already selected"
     bl_options = {'REGISTER', 'UNDO'}
 
     mode: EnumProperty(items=MODE_ITEMS, default='SET')
@@ -180,18 +180,18 @@ class OGCS_OT_select_similar(bpy.types.Operator):
     def execute(self, context):
         n = select_similar(context, self.mode)
         if n is None:
-            self.report({'WARNING'}, "Selecciona primero una cara de un fillet, agujero, etc.")
+            self.report({'WARNING'}, "First select a face of a fillet, hole, etc.")
         elif n == 0:
-            self.report({'WARNING'}, "La selección no toca ningún rasgo detectado")
+            self.report({'WARNING'}, "The selection touches no detected feature")
         else:
-            self.report({'INFO'}, f"{n} rasgos similares")
+            self.report({'INFO'}, f"{n} similar features")
         return {'FINISHED'}
 
 
 class OGCS_OT_analyze(bpy.types.Operator):
     bl_idname = "ogc_select.analyze"
-    bl_label = "Analizar malla"
-    bl_description = "Vuelve a detectar fillets, chaflanes, agujeros y ejes"
+    bl_label = "Analyze mesh"
+    bl_description = "Detect fillets, chamfers, holes and shafts again"
     bl_options = {'REGISTER'}
 
     @classmethod
@@ -208,8 +208,8 @@ class OGCS_OT_analyze(bpy.types.Operator):
 
 class OGCS_OT_step(bpy.types.Operator):
     bl_idname = "ogc_select.step"
-    bl_label = "Recorrer rasgos"
-    bl_description = "Selecciona y encuadra el rasgo siguiente / anterior de este tipo"
+    bl_label = "Step through features"
+    bl_description = "Select and frame the next / previous feature of this type"
     bl_options = {'REGISTER', 'UNDO'}
 
     kind: EnumProperty(items=KIND_ITEMS)
@@ -226,7 +226,7 @@ class OGCS_OT_step(bpy.types.Operator):
                 if _passes(context, r.features[i], True):
                     flat.append((obj, r.features[i]))
         if not flat:
-            self.report({'INFO'}, f"No hay {KIND_LABEL[self.kind].lower()}")
+            self.report({'INFO'}, f"No {KIND_LABEL[self.kind].lower()}")
             return {'CANCELLED'}
         idx = (_step.get(self.kind, -1 if self.direction > 0 else 0) + self.direction) % len(flat)
         _step[self.kind] = idx

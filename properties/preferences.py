@@ -1,12 +1,11 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Orbit Gizmo Cube - Copyright (C) 2026 FALL GT KMP
 # This program is free software: see the LICENSE file (GNU GPL v3 or later). It comes with NO WARRANTY.
-"""Preferencias del addon (Edit > Preferences > Add-ons > Orbit Gizmo Cube): el tema de color y su sincronización con Sketch KMP."""
+"""Preferencias del addon (Edit > Preferences > Add-ons > Orbit Gizmo Cube): el tema de color y su sincronización con Sketch KMP.
+El idioma lo pone Blender (Preferences > Interface > Translation)."""
 
 from __future__ import annotations
 
-from .. import i18n
-from ..i18n import UI
 import bpy
 from bpy.props import BoolProperty, EnumProperty, PointerProperty
 
@@ -43,15 +42,6 @@ def push_theme(name, other_class, mine):
         pass
 
 
-
-def _on_look(self, context):
-    """Animaciones y estilo de iconos del HUD."""
-    from ..ui import anim, live_icons
-    anim.ENABLED[0] = bool(self.ui_animations)
-    live_icons.STYLE[0] = self.icon_style
-    settings.redraw_all()
-
-
 def _on_selector(self, context):
     """Enciende / apaga el selector radial integrado (tecla A, panel lateral, marcas)."""
     try:
@@ -62,49 +52,25 @@ def _on_selector(self, context):
     settings.redraw_all()
 
 
-def load_look():
-    try:
-        p = bpy.context.preferences.addons[constants.ADDON_ID].preferences
-        _on_look(p, None)
-        i18n.set_language(getattr(p, "language", "EN"))
-    except Exception:
-        pass
-
-
 from ..selector.prefs import OGCS_Settings as _SelSettings, standalone_active as _standalone
 
 
-def _on_language(self, context):
-    """Idioma del HUD, paneles y selector (y el mismo en Sketch KMP si está sincronizado)."""
-    i18n.set_language(self.language)
-    i18n.redraw_all()
-    i18n.push_language(self, ("ARCH_Preferences",))
-
-
 class OGC_Preferences(bpy.types.AddonPreferences):
-    """Preferencias del addon (Edit > Preferences > Add-ons > Orbit Gizmo Cube): tema de color."""
+    """Orbit Gizmo Cube preferences"""
+    # Preferencias del addon (Edit > Preferences > Add-ons > Orbit Gizmo Cube): tema de color.
     bl_idname = constants.ADDON_ID
 
     theme: EnumProperty(name="Theme", description="Color theme of the gizmo and the navigation bar",
                         items=themes.THEME_ITEMS, default=themes.DEFAULT, update=_on_theme)
-    language: EnumProperty(name="Language", default="EN", update=_on_language, items=i18n.enum_items(),
-                           description="Language of the gizmo labels, toolbar, panels and radial selector")
-    sync_language: BoolProperty(name="Sync language with Sketch KMP", default=True,
-                                description="Changing the language here (or in Sketch KMP) changes it in both add-ons")
     sync_theme: BoolProperty(name="Sync theme with Sketch KMP", default=True,
                              description="Changing the theme here (or in Sketch KMP) changes it in both add-ons")
 
-    icon_style: EnumProperty(name="Icon style", default="FUSION", update=_on_look, items=[
-        ("FUSION", "Blender x FreeCAD", "Animated icons, each button with its own color (same palette as Sketch KMP)"),
-        ("THEME", "Theme accent", "Animated icons in the accent color of the theme")])
-    ui_animations: BoolProperty(name="UI animations", default=True, update=_on_look,
-                                description="Gem, arrows and toolbar light up smoothly and the icons move under the pointer")
 
     # --- selector radial integrado (Select KMP)
-    sel_enabled: BoolProperty(name="Radial selector", default=True, update=_on_selector,
-                              description="Built-in Select KMP: radial selection menu and fillet / chamfer / hole detector")
+    sel_enabled: BoolProperty(name="Selection pie menu", default=True, update=_on_selector,
+                              description="Built-in Select KMP: selection pie menu and fillet / chamfer / hole detector")
     sel_key_a: BoolProperty(name="Use A key", default=True, update=_on_selector,
-                            description="Tap A = select all as usual; hold A = radial selection menu")
+                            description="Tap A = select all as usual; hold A = selection pie menu")
     sel_panel: BoolProperty(name="Sidebar panel", default=True, update=_on_selector,
                             description="Show the 'Select KMP' tab in the 3D view sidebar (Edit Mode feature finder)")
     sel_show_settings: BoolProperty(name="Selector settings", default=False)
@@ -112,17 +78,14 @@ class OGC_Preferences(bpy.types.AddonPreferences):
 
     def draw(self, context):
         """Dibuja las preferencias."""
-        row = UI(self.layout).row(align=True)
-        row.prop(self, "language", icon='WORLD')
-        row.prop(self, "sync_language", text="", icon='LINKED' if self.sync_language else 'UNLINKED')
-        UI(self.layout).prop(self, "theme")
-        UI(self.layout).prop(self, "sync_theme")
-        UI(self.layout).prop(self, "icon_style")
-        UI(self.layout).prop(self, "ui_animations")
+        lay = self.layout
+        lay.prop(self, "theme")
+        lay.prop(self, "sync_theme")
+        lay.label(text="Language: Edit > Preferences > Interface > Translation", icon='WORLD')
 
-        box = UI(self.layout).box()
+        box = lay.box()
         row = box.row()
-        row.prop(self, "sel_enabled", text="Radial selector (Select KMP)", icon='RESTRICT_SELECT_OFF')
+        row.prop(self, "sel_enabled", text="Selection pie menu (Select KMP)", icon='RESTRICT_SELECT_OFF')
         sub = box.column()
         sub.active = self.sel_enabled
         row = sub.row(align=True)

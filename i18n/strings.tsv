@@ -652,3 +652,68 @@ You can keep working without losing anything	You can keep working without losing
 Zoom: drag up / down	Zoom: drag up / down	Zoom: arrastra arriba / abajo	Zoom: arraste para cima / baixo	Kuza: buruta juu / chini	Qarreb: ngod l-ʿel / l-tḥeth
 Ángulo plano (°)	Flat angle (°)	Ángulo plano (°)	Ângulo plano (°)	Pembe bapa (°)	Zawita pshiṭta (°)
 Ángulo vivo (°)	Sharp angle (°)	Ángulo vivo (°)	Ângulo vivo (°)	Pembe kali (°)	Zawita ḥarripta (°)
+chamfers, holes and shafts.	chamfers, holes and shafts.	chaflanes, agujeros y ejes.	chanfros, furos e eixos.	chamfa, mashimo na mihimili.	
+Selection pie menu	Selection pie menu	Menú circular de selección	Menu circular de seleção	Menyu ya duara ya uteuzi	
+Selection pie menu (Select KMP)	Selection pie menu (Select KMP)	Menú circular de selección (Select KMP)	Menu circular de seleção (Select KMP)	Menyu ya duara ya uteuzi (Select KMP)	
+Pie menu (A)	Pie menu (A)	Menú circular (A)	Menu circular (A)	Menyu ya duara (A)	
+Select KMP Pie Menu	Select KMP Pie Menu	Menú circular Select KMP	Menu circular Select KMP	Menyu ya duara ya Select KMP	
+Tap: select all. Hold: selection pie menu	Tap: select all. Hold: selection pie menu	Toque: seleccionar todo. Mantener: menú circular de selección	Toque: selecionar tudo. Segurar: menu circular de seleção		
+Hold A in the viewport: pie menu	Hold A in the viewport: pie menu	Mantén A en el visor: menú circular	Segure A na viewport: menu circular	Shikilia A kwenye kitazamo: menyu ya duara	
+Press Analyze or open the pie menu (A)	Press Analyze or open the pie menu (A)	Pulsa Analizar o abre el menú circular (A)	Clique em Analisar ou abra o menu circular (A)	Bonyeza Chambua au fungua menyu ya duara (A)	
+A pie > Loops…: choose direction	A pie > Loops…: choose direction	Menú A > Bucles…: elegir dirección	Menu A > Laços…: escolher direção	Menyu A > Mizunguko…: chagua mwelekeo	
+Loops	Loops	Bucles	Laços	Mizunguko	
+Loops…	Loops…	Bucles…	Laços…	Mizunguko…	
+Loops, rings and paths from the selected element, with the active pattern	Loops, rings and paths from the selected element, with the active pattern	Bucles, anillos y rutas desde el elemento elegido, con el patrón activo	Laços, anéis e caminhos a partir do elemento escolhido, com o padrão ativo		
+Wheel grows or shrinks the selection; click or Enter accepts, Esc undoes	Wheel grows or shrinks the selection; click or Enter accepts, Esc undoes	La rueda crece o reduce la selección; clic o Enter acepta, Esc deshace	A roda aumenta ou reduz a seleção; clique ou Enter aceita, Esc desfaz		
+Same Type	Same Type	Mismo tipo	Mesmo tipo	Aina moja	
+Same Data	Same Data	Mismos datos	Mesmos dados	Data sawa	
+Shortest Path	Shortest Path	Ruta más corta	Caminho mais curto	Njia fupi zaidi	
+Loop + Ring	Loop + Ring	Bucle + anillo	Laço + anel	Mzunguko + pete	
+Language: Edit > Preferences > Interface > Translation	Language: Edit > Preferences > Interface > Translation	Idioma: Edit > Preferences > Interface > Translation	Idioma: Edit > Preferences > Interface > Translation	Lugha: Edit > Preferences > Interface > Translation	
+Color theme of the gizmo and the navigation bar	Color theme of the gizmo and the navigation bar	Tema de color del gizmo y de la barra de navegación	Tema de cor do gizmo e da barra de navegação		
+Changing the theme here (or in Sketch KMP) changes it in both add-ons	Changing the theme here (or in Sketch KMP) changes it in both add-ons	Cambiar el tema aquí (o en Sketch KMP) lo cambia en ambos add-ons	Mudar o tema aqui (ou no Sketch KMP) muda nos dois add-ons		
+Tap A = select all as usual; hold A = selection pie menu	Tap A = select all as usual; hold A = selection pie menu	Toque de A = seleccionar todo como siempre; mantener A = menú circular de selección	Toque em A = selecionar tudo como sempre; segurar A = menu circular de seleção		
+Built-in Select KMP: selection pie menu and fillet / chamfer / hole detector	Built-in Select KMP: selection pie menu and fillet / chamfer / hole detector	Select KMP integrado: menú circular de selección y detector de fillets / chaflanes / agujeros	Select KMP integrado: menu circular de seleção e detector de fillets / chanfros / furos		
+Tap only opens the pie menu	Tap only opens the pie menu	El toque solo abre el menú circular	O toque só abre o menu circular	Kugusa hufungua menyu ya duara tu	
+Releasing A before this time acts like a normal A press	Releasing A before this time acts like a normal A press	Soltar A antes de este tiempo actúa como A normal	Soltar A antes desse tempo age como um A normal		
+Switch to face select mode when selecting features	Switch to face select mode when selecting features	Al seleccionar rasgos cambia a selección por caras	Ao selecionar recursos muda para seleção por faces		
+When growing / shrinking, step by faces (more even) instead of by vertices	When growing / shrinking, step by faces (more even) instead of by vertices	Al crecer/reducir, avanzar por caras (más uniforme) en vez de por vértices	Ao aumentar/reduzir, avançar por faces (mais uniforme) em vez de por vértices		
+Double click selects the loop (Shift adds, Ctrl removes, Alt ring)	Double click selects the loop (Shift adds, Ctrl removes, Alt ring)	Doble clic selecciona el bucle (Shift añade, Ctrl quita, Alt anillo)	Clique duplo seleciona o laço (Shift adiciona, Ctrl remove, Alt anel)		
+Color the detected features in the viewport (last analysis)	Color the detected features in the viewport (last analysis)	Colorea en el visor los rasgos detectados (último análisis)	Colore na viewport os recursos detectados (última análise)		
+Show F1, C2, H3… on each feature	Show F1, C2, H3… on each feature	Muestra F1, C2, H3… sobre cada rasgo	Mostra F1, C2, H3… sobre cada recurso		
+Marks are visible even behind other faces	Marks are visible even behind other faces	Las marcas se ven aunque estén detrás de otras caras	As marcas aparecem mesmo atrás de outras faces		
+Pattern for loops: double click and the Loops pie menu	Pattern for loops: double click and the Loops pie menu	Patrón para bucles: doble clic y el menú circular de bucles	Padrão para laços: clique duplo e o menu circular de laços		
+1 = select, 0 = skip. E.g.: 1101, 10010	1 = select, 0 = skip. E.g.: 1101, 10010	1 = seleccionar, 0 = saltar. Ej.: 1101, 10010	1 = selecionar, 0 = pular. Ex.: 1101, 10010	1 = chagua, 0 = ruka. Mf.: 1101, 10010	
+The whole loop	The whole loop	Todo el bucle	O laço inteiro	Mzunguko wote	
+One yes, one no (alternating)	One yes, one no (alternating)	Uno sí, uno no (intercalado)	Um sim, um não (alternado)	Moja ndiyo, moja hapana	
+One yes, two no	One yes, two no	Uno sí, dos no	Um sim, dois não	Moja ndiyo, mbili hapana	
+Two yes, one no	Two yes, one no	Dos sí, uno no	Dois sim, um não	Mbili ndiyo, moja hapana	
+Two yes, two no	Two yes, two no	Dos sí, dos no	Dois sim, dois não	Mbili ndiyo, mbili hapana	
+One yes, three no	One yes, three no	Uno sí, tres no	Um sim, três não	Moja ndiyo, tatu hapana	
+Custom	Custom	Propio	Próprio	Maalum	
+Pattern typed by hand with 1 and 0	Pattern typed by hand with 1 and 0	Patrón escrito a mano con 1 y 0	Padrão escrito à mão com 1 e 0		
+No loop found	No loop found	No se encontró ningún bucle	Nenhum laço encontrado	Hakuna mzunguko uliopatikana	
+Double-Click Loop	Double-Click Loop	Bucle con doble clic	Laço com clique duplo	Mzunguko kwa kubofya mara mbili	
+Select every feature of this type (Shift: add, Ctrl: remove)	Select every feature of this type (Shift: add, Ctrl: remove)	Selecciona todos los rasgos de este tipo (Shift: añadir, Ctrl: quitar)	Seleciona todos os recursos deste tipo (Shift: adicionar, Ctrl: remover)		
+Select the features with the same type and radius as the ones already selected	Select the features with the same type and radius as the ones already selected	Selecciona los rasgos del mismo tipo y radio que los ya seleccionados	Seleciona os recursos do mesmo tipo e raio que os já selecionados		
+First select a face of a fillet, hole, etc.	First select a face of a fillet, hole, etc.	Selecciona primero una cara de un fillet, agujero, etc.	Selecione primeiro uma face de um fillet, furo, etc.		
+The selection touches no detected feature	The selection touches no detected feature	La selección no toca ningún rasgo detectado	A seleção não toca nenhum recurso detectado		
+Detect fillets, chamfers, holes and shafts again	Detect fillets, chamfers, holes and shafts again	Vuelve a detectar fillets, chaflanes, agujeros y ejes	Detecta de novo fillets, chanfros, furos e eixos		
+Select and frame the next / previous feature of this type	Select and frame the next / previous feature of this type	Selecciona y encuadra el rasgo siguiente / anterior de este tipo	Seleciona e enquadra o recurso seguinte / anterior deste tipo		
+Below this angle two faces count as the same flat surface	Below this angle two faces count as the same flat surface	Por debajo de este ángulo dos caras se consideran la misma superficie plana	Abaixo deste ângulo duas faces contam como a mesma superfície plana		
+Edges above this angle split a curved surface	Edges above this angle split a curved surface	Aristas por encima de este ángulo cortan una superficie curva	Arestas acima deste ângulo cortam uma superfície curva		
+Maximum width of a fillet / chamfer strip, relative to the object diagonal	Maximum width of a fillet / chamfer strip, relative to the object diagonal	Ancho máximo de una franja de fillet/chaflán, relativo a la diagonal del objeto	Largura máxima de uma faixa de fillet/chanfro, relativa à diagonal do objeto		
+Maximum radius for a curved surface to count as a fillet (relative to the diagonal)	Maximum radius for a curved surface to count as a fillet (relative to the diagonal)	Radio máximo para llamar fillet a una superficie curva (relativo a la diagonal)	Raio máximo para uma superfície curva contar como fillet (relativo à diagonal)		
+Allowed radius difference (5% = 0.05)	Allowed radius difference (5% = 0.05)	Diferencia de radio permitida (5% = 0.05)	Diferença de raio permitida (5% = 0.05)		
+max.	max.	máx.	máx.	upeo	
+Shown in: %s (%s)	Shown in: %s (%s)	Se muestra en: %s (%s)	Mostrado em: %s (%s)	Inaonyeshwa kwa: %s (%s)	
+Unit Scale: %s	Unit Scale: %s	Escala de unidad: %s	Escala da unidade: %s	Kipimo cha kizio: %s	
+Grid cell: %s	Grid cell: %s	Celda de la cuadrícula: %s	Célula da grade: %s	Kisanduku cha gridi: %s	
+Finest line: %s	Finest line: %s	Línea más fina: %s	Linha mais fina: %s	Mstari mwembamba zaidi: %s	
+Cell (%s)	Cell (%s)	Celda (%s)	Célula (%s)	Kisanduku (%s)	
+Orbit the view one step in this direction	Orbit the view one step in this direction	Gira la vista un paso en esta dirección	Gira a vista um passo nesta direção	Zungusha mwonekano hatua moja kuelekea huku	
+Toggle Camera View	Toggle Camera View	Alternar vista de cámara	Alternar vista da câmera	Badili mwonekano wa kamera	
+Enter or leave the active camera view	Enter or leave the active camera view	Entra o sale de la vista de la cámara activa	Entra ou sai da vista da câmera ativa		
+Home View	Home View	Vista de inicio	Vista inicial	Mwonekano wa nyumbani	
+Orbit Step	Orbit Step	Paso de giro	Passo de giro	Hatua ya kuzunguka	
+Units	Units	Unidades	Unidades	Vizio	

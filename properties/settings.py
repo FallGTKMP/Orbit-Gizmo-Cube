@@ -43,13 +43,14 @@ def apply_native(self=None, context=None):
 
 
 class OGC_Settings(bpy.types.PropertyGroup):
-    """Grupo de propiedades que almacena los ajustes generales del cubo de navegación, como activación, visibilidad de la barra, tamaño, opacidad y duración de la animación."""
+    """Orbit Gizmo Cube display settings"""
+    # Grupo de propiedades que almacena los ajustes generales del cubo de navegación, como activación, visibilidad d
     enabled: BoolProperty(name="Enable ViewCube", default=True,
                           update=apply_native)
     show_navbar: BoolProperty(name="Show Navigation Bar", default=True,
                               update=redraw_all)
-    show_tooltips: BoolProperty(name="Show Button Names", default=True,
-                                description="Name the toolbar button under the pointer",
+    show_tooltips: BoolProperty(name="Show Button Tooltips", default=True,
+                                description="Show a tooltip for the gizmo button under the pointer",
                                 update=redraw_all)
     hide_native: BoolProperty(name="Hide Blender Navigation Gizmo",
                               default=True, update=apply_native)
@@ -96,7 +97,8 @@ def _on_native_changed(self, context):
 
 
 class OGC_UnitSettings(bpy.types.PropertyGroup):
-    """Grupo de propiedades guardado dentro de cada escena. Contiene las opciones de sincronización de cuadrícula, tamaño de celda, subdivisiones y conversión de unidades."""
+    """Units and grid settings of the scene"""
+    # Grupo de propiedades guardado dentro de cada escena. Contiene las opciones de sincronización de cuadrícula, ta
     auto_grid: BoolProperty(
         name="Keep Grid in Step with Units", default=True,
         description="Whenever the scene's unit system, length unit or unit "

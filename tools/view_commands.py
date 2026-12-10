@@ -8,11 +8,11 @@ from __future__ import annotations
 import time
 
 import bpy
-from bpy.props import BoolProperty, FloatVectorProperty, StringProperty
+from bpy.props import BoolProperty, EnumProperty, FloatVectorProperty, StringProperty
 from mathutils import Quaternion
 
 from . import actions
-from ..core import constants
+from ..core import constants, cube_math
 
 
 class OGC_OT_set_view(bpy.types.Operator):
@@ -127,4 +127,76 @@ class OGC_OT_toggle_projection(bpy.types.Operator):
         return {'FINISHED'}
 
 
-classes = (OGC_OT_set_view, OGC_OT_toggle_projection)
+def _in_view3d(context):
+    return bool(context.space_data and context.space_data.type == 'VIEW_3D' and context.region_data)
+
+
+class OGC_OT_home(bpy.types.Operator):
+    """Vista de inicio: isométrica y encuadrando la selección (botón de la casa)."""
+    bl_idname = "viewcube_nav.home"
+    bl_label = "Home View"
+    bl_description = "Home view (isometric, frames the selection)"
+    bl_options = {'INTERNAL'}
+
+    @classmethod
+    def poll(cls, context):
+        return _in_view3d(context)
+
+    def invoke(self, context, event):
+        q = cube_math.rotation_from_dir(constants.HOME_DIRECTION)
+        bpy.ops.viewcube_nav.set_view('INVOKE_DEFAULT', rotation=q, frame=True)
+        return {'FINISHED'}
+
+
+class OGC_OT_orbit_step(bpy.types.Operator):
+    """Flechas alrededor del cubo: giran la vista un paso (Arrow Step) en su dirección."""
+    bl_idname = "viewcube_nav.orbit_step"
+    bl_label = "Orbit Step"
+    bl_description = "Orbit the view one step in this direction"
+    bl_options = {'INTERNAL'}
+
+    direction: EnumProperty(name="Direction", items=[
+        ('UP', "Up", ""), ('DOWN', "Down", ""), ('LEFT', "Left", ""), ('RIGHT', "Right", ""),
+        ('ROLL_L', "Roll Left", ""), ('ROLL_R', "Roll Right", "")])
+
+    @classmethod
+    def poll(cls, context):
+        return _in_view3d(context)
+
+    def invoke(self, context, event):
+        s = getattr(context.window_manager, constants.PROP)
+        q = actions.arrow_rotation(actions.current_rotation(context), self.direction, s.step_angle)
+        bpy.ops.viewcube_nav.set_view('INVOKE_DEFAULT', rotation=tuple(q), frame=False)
+        return {'FINISHED'}
+
+
+class OGC_OT_toggle_camera(bpy.types.Operator):
+    """Entra o sale de la vista de la cámara activa."""
+    bl_idname = "viewcube_nav.toggle_camera"
+    bl_label = "Toggle Camera View"
+    bl_description = "Enter or leave the active camera view"
+    bl_options = {'INTERNAL'}
+
+    @classmethod
+    def poll(cls, context):
+        return _in_view3d(context)
+
+    def execute(self, context):
+        actions.toggle_camera(context)
+        return {'FINISHED'}
+
+
+class OGC_OT_units_menu(bpy.types.Operator):
+    """Abre el menú nativo de unidades (botón de la regla)."""
+    bl_idname = "viewcube_nav.units_menu"
+    bl_label = "Units"
+    bl_description = "Units: click to change"
+    bl_options = {'INTERNAL'}
+
+    def invoke(self, context, event):
+        bpy.ops.wm.call_menu('INVOKE_DEFAULT', name="VIEW3D_MT_viewcube_units")
+        return {'FINISHED'}
+
+
+classes = (OGC_OT_set_view, OGC_OT_toggle_projection, OGC_OT_home, OGC_OT_orbit_step, OGC_OT_toggle_camera,
+           OGC_OT_units_menu)

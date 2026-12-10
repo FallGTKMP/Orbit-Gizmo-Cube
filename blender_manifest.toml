@@ -1,15 +1,18 @@
 schema_version = "1.0.0"
 id = "orbit_gizmo_cube"
-version = "1.19.1"
-name = "Orbit Gizmo Cube"
-tagline = "Orbit gem, toolbar, unit grid and radial selector"
+version = "1.0.0"
+name = "Orbit Gizmo Cube Lite"
+tagline = "Orbit gem, navigation buttons, unit grid and selection pie menu"
 maintainer = "FALL GT KMP"
 type = "add-on"
 blender_version_min = "5.1.0"
 license = ["SPDX:GPL-3.0-or-later"]
 copyright = ["2026 FALL GT KMP (Kreative Mechanic Project)"]
-website = "https://github.com/FallGTKMP/Orbit-Gizmo-Cube"
+website = "https://github.com/FallGTKMP/Orbit-Gizmo-Cube/tree/lite"
 tags = ["3D View", "Camera", "User Interface"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/.gitignore"]
 
 [permissions]
 clipboard = "Copy converted unit values"

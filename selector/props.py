@@ -12,20 +12,20 @@ def _redraw(self, context):
 
 
 class OGCS_SceneProps(bpy.types.PropertyGroup):
-    overlay: BoolProperty(name="Marcas en el visor", default=False, update=_redraw,
-                          description="Colorea en el visor los rasgos detectados (último análisis)")
-    labels: BoolProperty(name="Etiquetas", default=True, update=_redraw,
-                         description="Muestra F1, C2, H3… sobre cada rasgo")
-    xray: BoolProperty(name="Ver a través", default=True, update=_redraw,
-                       description="Las marcas se ven aunque estén detrás de otras caras")
-    use_rfilter: BoolProperty(name="Filtrar por radio", default=False)
-    rmin: FloatProperty(name="Mín.", default=0.0, min=0.0, unit='LENGTH')
-    rmax: FloatProperty(name="Máx.", default=1.0, min=0.0, unit='LENGTH')
-    show_settings: BoolProperty(name="Ajustes del detector", default=False)
-    pattern: EnumProperty(name="Patrón", items=PATTERN_ITEMS, default='1',
-                          description="Patrón para bucles: doble clic y botón central del radial")
-    pattern_custom: StringProperty(name="Patrón propio", default="1101",
-                                   description="1 = seleccionar, 0 = saltar. Ej.: 1101, 10010")
+    overlay: BoolProperty(name="Marks in the viewport", default=False, update=_redraw,
+                          description="Color the detected features in the viewport (last analysis)")
+    labels: BoolProperty(name="Labels", default=True, update=_redraw,
+                         description="Show F1, C2, H3… on each feature")
+    xray: BoolProperty(name="See through", default=True, update=_redraw,
+                       description="Marks are visible even behind other faces")
+    use_rfilter: BoolProperty(name="Filter by radius", default=False)
+    rmin: FloatProperty(name="Min.", default=0.0, min=0.0, unit='LENGTH')
+    rmax: FloatProperty(name="Max.", default=1.0, min=0.0, unit='LENGTH')
+    show_settings: BoolProperty(name="Detector settings", default=False)
+    pattern: EnumProperty(name="Pattern", items=PATTERN_ITEMS, default='1',
+                          description="Pattern for loops: double click and the Loops pie menu")
+    pattern_custom: StringProperty(name="Own pattern", default="1101",
+                                   description="1 = select, 0 = skip. E.g.: 1101, 10010")
 
 
 classes = (OGCS_SceneProps,)

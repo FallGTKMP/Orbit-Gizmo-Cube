@@ -8,19 +8,19 @@ from bpy_extras.view3d_utils import location_3d_to_region_2d
 from . import walk as W
 from ..detect import cache
 
-MODE_LABEL = {'VERT': "Vértice", 'EDGE': "Arista", 'FACE': "Cara"}
-ELEM_PLURAL = {'VERT': "vértices", 'EDGE': "aristas", 'FACE': "caras"}
+MODE_LABEL = {'VERT': "Vertex", 'EDGE': "Edge", 'FACE': "Face"}
+ELEM_PLURAL = {'VERT': "vertices", 'EDGE': "edges", 'FACE': "faces"}
 PATTERN_ITEMS = [
-    ('1', "Continuo", "Todo el bucle"),
-    ('10', "1 · 1", "Uno sí, uno no (intercalado)"),
-    ('100', "1 · 2", "Uno sí, dos no"),
-    ('110', "2 · 1", "Dos sí, uno no"),
-    ('1100', "2 · 2", "Dos sí, dos no"),
-    ('1000', "1 · 3", "Uno sí, tres no"),
-    ('CUSTOM', "Propio", "Patrón escrito a mano con 1 y 0"),
+    ('1', "Continuous", "The whole loop"),
+    ('10', "1 · 1", "One yes, one no (alternating)"),
+    ('100', "1 · 2", "One yes, two no"),
+    ('110', "2 · 1", "Two yes, one no"),
+    ('1100', "2 · 2", "Two yes, two no"),
+    ('1000', "1 · 3", "One yes, three no"),
+    ('CUSTOM', "Custom", "Pattern typed by hand with 1 and 0"),
 ]
 PATTERN_KEYS = [k for k, _, _ in PATTERN_ITEMS]
-SEAM_NOTE = " (el bucle no es múltiplo del patrón: hay un salto en la unión)"
+SEAM_NOTE = " (the loop is not a multiple of the pattern: there is a jump at the seam)"
 
 
 def elem_mode(context):
@@ -244,7 +244,7 @@ class Session:
             write_sel(bm, self.mode, final, act)
             bmesh.update_edit_mesh(o.data, loop_triangles=False, destructive=False)
         if n == 0:
-            return "No se encontró ningún bucle"
+            return "No loop found"
         msg = f"{n} {ELEM_PLURAL[self.mode]} · {W.describe_pattern(pat)}"
         return msg + (SEAM_NOTE if seam else "")
 
@@ -255,8 +255,8 @@ def path_select(pat):
         bpy.ops.mesh.shortest_path_select(use_fill=False, nth=nth[0], skip=nth[1], offset=0)
     except RuntimeError as ex:
         return str(ex).split("\n")[0].replace("Error: ", "")
-    note = "" if W.simple_nth(pat) else " (patrón propio no aplica a la ruta: continuo)"
-    return "Ruta más corta · " + W.describe_pattern(pat if W.simple_nth(pat) else "1") + note
+    note = "" if W.simple_nth(pat) else " (custom patterns do not apply to paths: continuous)"
+    return "Shortest path · " + W.describe_pattern(pat if W.simple_nth(pat) else "1") + note
 
 
 # ----------------------------------------------------------------- doble clic
@@ -287,12 +287,12 @@ def _native(ring, **kw):
 
 class OGCS_OT_loop_pick(bpy.types.Operator):
     bl_idname = "ogc_select.loop_pick"
-    bl_label = "Bucle con doble clic"
-    bl_description = "Doble clic: bucle continuo o con el patrón activo (Shift añade, Ctrl quita, Alt anillo)"
+    bl_label = "Double-Click Loop"
+    bl_description = "Double click: continuous loop or the active pattern (Shift adds, Ctrl removes, Alt ring)"
     bl_options = {'REGISTER', 'UNDO'}
 
-    mode: bpy.props.EnumProperty(items=[('SET', "Reemplazar", ""), ('ADD', "Añadir", ""), ('SUB', "Quitar", "")])
-    ring: bpy.props.BoolProperty(name="Anillo", default=False)
+    mode: bpy.props.EnumProperty(items=[('SET', "Replace", ""), ('ADD', "Add", ""), ('SUB', "Remove", "")])
+    ring: bpy.props.BoolProperty(name="Ring", default=False)
 
     @classmethod
     def poll(cls, context):
@@ -349,7 +349,7 @@ class OGCS_OT_loop_pick(bpy.types.Operator):
             write_sel(bm, mode, final, seed if seed in final else None)
             bmesh.update_edit_mesh(o.data, loop_triangles=False, destructive=False)
         if n:
-            self.report({'INFO'}, f"{'Anillo' if self.ring else 'Bucle'} · {W.describe_pattern(pat)}"
+            self.report({'INFO'}, f"{'Ring' if self.ring else 'Loop'} · {W.describe_pattern(pat)}"
                         + (SEAM_NOTE if seam else ""))
         return {'FINISHED'}
 

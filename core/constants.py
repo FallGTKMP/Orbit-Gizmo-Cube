@@ -15,23 +15,11 @@ UNITS_PROP = "viewcube_units"
 # El último botón siempre permite cambiar entre perspectiva y ortográfica.
 BUTTONS = ("HOME", "ZOOM", "PAN", "CAMERA", "PROJECTION", "UNITS")
 
-# Estos botones se activan con un clic; ZOOM y PAN funcionan mientras se arrastra el ratón.
-CLICK_BUTTONS = ("HOME", "CAMERA", "PROJECTION", "UNITS")
-DRAG_BUTTONS = ("ZOOM", "PAN")
-
 # Distancia mínima, en píxeles, que debe recorrer el cursor para considerar que se está arrastrando.
 DRAG_START_PX = 6
 
 # Dirección isométrica inicial (x, y, z) desde la que se observa la escena al usar la vista de inicio.
 HOME_DIRECTION = (1.0, -1.0, 1.0)
 
-TOOLTIPS = {
-    "HOME": "Home view (isometric, frames the selection)",
-    "ZOOM": "Zoom: drag up / down",
-    "PAN": "Pan: drag",
-    "CAMERA": "Camera view",
-    "UNITS": "Units: click to change",
-}
-
-# Lista del cuadrito de unidades (de arriba hacia abajo). NONE = sin sistema de unidades.
+# Unidades del menú del botón de la regla (de arriba hacia abajo). NONE = sin sistema de unidades.
 UNIT_CHOICES = ("MILLIMETERS", "CENTIMETERS", "METERS", "KILOMETERS", "INCHES", "FEET", "MILES", "NONE")

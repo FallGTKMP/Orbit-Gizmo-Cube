@@ -1,162 +1,88 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# FALL GT KMP (Kreative Mechanic Project) - idiomas compartidos por Sketch KMP y Orbit Gizmo Cube.
-"""Idioma de la interfaz del add-on (independiente del idioma de Blender).
+# Orbit Gizmo Cube - Copyright (C) 2026 FALL GT KMP
+# This program is free software: see the LICENSE file (GNU GPL v3 or later). It comes with NO WARRANTY.
+"""Traducciones con el sistema propio de Blender (bpy.app.translations).
 
-    tr("Finish sketch")  -> texto en el idioma elegido (si no está en la tabla, sale tal cual)
-    UI(layout)           -> envoltorio de un layout de Blender que traduce los textos de label / operator / prop
+Todo el texto del add-on está en inglés. Si el usuario activa la traducción de la interfaz en
+Edit > Preferences > Interface > Translation, Blender muestra estos textos en su idioma.
 
 La tabla está en strings.tsv (una línea por texto: original, en, es, pt, sw, arc). Para corregir o añadir una
-traducción basta con editar ese archivo: no hay que tocar código.
-El arameo va en letras latinas (transliteración): Blender no sabe unir ni escribir de derecha a izquierda el
-alfabeto siríaco. Es una primera versión: conviene que la revise un hablante."""
+traducción basta con editar ese archivo. La clave es el texto inglés (columna "en"). La columna "arc" se conserva
+en el archivo pero no se usa: Blender no ofrece arameo como idioma de interfaz."""
 
 from __future__ import annotations
 
 import os
 
-LANGS = (("EN", "English", "English"), ("ES", "Español", "Spanish"), ("PT", "Português", "Portuguese"),
-         ("SW", "Kiswahili", "Swahili (East Africa)"), ("ARC", "Arāmāyā (beta)", "Aramaic, Latin letters (first version)"))
-_COL = {"EN": 0, "ES": 1, "PT": 2, "SW": 3, "ARC": 4}
-CURRENT = ["EN"]
-_tab = {}
+import bpy
+
+# columna del archivo -> códigos de idioma de Blender que la usan
+LOCALES = {2: ("es",), 3: ("pt", "pt_BR"), 4: ("sw",)}
+CONTEXTS = ("*", "Operator")          # contexto por defecto y el de las etiquetas de operadores
+FACE_CTX = "OrbitGizmoCube face"      # contexto propio de los nombres dibujados sobre el cubo
+
+# Nombres de las caras del cubo (se dibujan con letras vectoriales propias sobre cada cara).
+FACE_WORDS = {
+    "es": {"FRONT": "FRENTE", "BACK": "ATRÁS", "RIGHT": "DERECHA", "LEFT": "IZQUIERDA", "TOP": "ARRIBA", "BOTTOM": "ABAJO"},
+    "pt": {"FRONT": "FRENTE", "BACK": "TRÁS", "RIGHT": "DIREITA", "LEFT": "ESQUERDA", "TOP": "TOPO", "BOTTOM": "BASE"},
+    "sw": {"FRONT": "MBELE", "BACK": "NYUMA", "RIGHT": "KULIA", "LEFT": "KUSHOTO", "TOP": "JUU", "BOTTOM": "CHINI"},
+}
+FACE_WORDS["pt_BR"] = FACE_WORDS["pt"]
 
 
-def _load():
+def build():
+    """Diccionario en el formato de bpy.app.translations.register: {idioma: {(contexto, inglés): traducción}}."""
+    out = {code: {} for codes in LOCALES.values() for code in codes}
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "strings.tsv")
     try:
         with open(path, encoding="utf-8") as f:
             for line in f:
                 if not line.strip() or line.startswith("#"):
                     continue
-                p = line.rstrip("\n").split("\t")
-                if len(p) >= 6:
-                    _tab[p[0]] = p[1:6]
+                cols = line.rstrip("\n").split("\t")
+                if len(cols) < 5 or not cols[1]:
+                    continue
+                en = cols[1]
+                for col, codes in LOCALES.items():
+                    tr = cols[col] if col < len(cols) else ""
+                    if not tr or tr == en:
+                        continue
+                    for code in codes:
+                        for ctx in CONTEXTS:
+                            out[code][(ctx, en)] = tr
     except OSError:
         pass
+    for code, words in FACE_WORDS.items():
+        for en, tr in words.items():
+            out.setdefault(code, {})[(FACE_CTX, en)] = tr
+    return out
 
 
-_load()
-
-
-def set_language(code):
-    CURRENT[0] = code if code in _COL else "EN"
-
-
-def tr(s):
-    """Texto traducido al idioma actual (o el mismo si no hay traducción)."""
+def tr(s, ctx=None):
+    """Texto en el idioma de la interfaz de Blender (si el usuario activó la traducción)."""
     if not s or not isinstance(s, str):
         return s
-    row = _tab.get(s)
-    if row is None:
-        return s
-    v = row[_COL.get(CURRENT[0], 0)]
-    return v or s
+    return bpy.app.translations.pgettext_iface(s, ctx) if ctx else bpy.app.translations.pgettext_iface(s)
 
 
-def enum_items():
-    return [(c, n, d) for c, n, d in LANGS]
+def face_word(label):
+    """Nombre de una cara del cubo (FRONT, TOP...) en el idioma de la interfaz."""
+    return bpy.app.translations.pgettext_iface(label, FACE_CTX)
 
 
-# ----------------------------------------------------------------- layouts de Blender traducidos
-def _op_label(idname):
+_KEY = __package__.rsplit(".", 1)[0] if __package__ else "orbit_gizmo_cube"
+
+
+def register():
     try:
-        import bpy
-        cat, _, name = idname.partition(".")
-        return getattr(getattr(bpy.ops, cat), name).get_rna_type().name
-    except Exception:
-        return None
-
-
-class UI:
-    """Envuelve un UILayout: label / operator / prop / menu salen traducidos; row, column, box... devuelven otro UI."""
-    __slots__ = ("_l",)
-
-    def __init__(self, layout):
-        object.__setattr__(self, "_l", layout)
-
-    def __getattr__(self, name):
-        return getattr(self._l, name)
-
-    def __setattr__(self, name, value):
-        setattr(self._l, name, value)
-
-    def _wrap(self, v):
-        return UI(v) if v is not None and hasattr(v, "operator") else v
-
-    def row(self, *a, **k):
-        if "heading" in k:
-            k["heading"] = tr(k["heading"])
-        return self._wrap(self._l.row(*a, **k))
-
-    def column(self, *a, **k):
-        if "heading" in k:
-            k["heading"] = tr(k["heading"])
-        return self._wrap(self._l.column(*a, **k))
-
-    def box(self, *a, **k):
-        return self._wrap(self._l.box(*a, **k))
-
-    def split(self, *a, **k):
-        return self._wrap(self._l.split(*a, **k))
-
-    def grid_flow(self, *a, **k):
-        return self._wrap(self._l.grid_flow(*a, **k))
-
-    def column_flow(self, *a, **k):
-        return self._wrap(self._l.column_flow(*a, **k))
-
-    def label(self, *a, **k):
-        if "text" in k:
-            k["text"] = tr(k["text"])
-        elif a:
-            a = (tr(a[0]),) + a[1:]
-        return self._l.label(*a, **k)
-
-    def operator(self, idname, *a, **k):
-        if "text" in k:
-            k["text"] = tr(k["text"])
-        else:
-            lab = _op_label(idname)
-            if lab:
-                k["text"] = tr(lab)
-        return self._l.operator(idname, *a, **k)
-
-    def prop(self, data, prop, *a, **k):
-        if "text" in k:
-            k["text"] = tr(k["text"])
-        else:
-            try:
-                k["text"] = tr(data.bl_rna.properties[prop].name)
-            except Exception:
-                pass
-        return self._l.prop(data, prop, *a, **k)
-
-    def menu(self, *a, **k):
-        if "text" in k:
-            k["text"] = tr(k["text"])
-        return self._l.menu(*a, **k)
-
-
-def push_language(mine, other_classes):
-    """El mismo idioma en el otro add-on (Sketch KMP <-> Orbit Gizmo Cube) si ambos tienen 'Sync language' encendido."""
-    if not getattr(mine, "sync_language", True):
-        return
-    try:
-        import bpy
-        for a in bpy.context.preferences.addons.values():
-            p = a.preferences
-            if p is not None and p != mine and type(p).__name__ in other_classes and getattr(p, "sync_language", True) \
-                    and getattr(p, "language", None) not in (None, mine.language):
-                p.language = mine.language
+        bpy.app.translations.unregister(_KEY)
     except Exception:
         pass
+    bpy.app.translations.register(_KEY, build())
 
 
-def redraw_all():
+def unregister():
     try:
-        import bpy
-        for win in bpy.context.window_manager.windows:
-            for area in win.screen.areas:
-                area.tag_redraw()
+        bpy.app.translations.unregister(_KEY)
     except Exception:
         pass

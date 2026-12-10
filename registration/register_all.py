@@ -12,6 +12,7 @@ from bpy.props import PointerProperty
 from ..core import constants
 from ..properties import preferences, settings
 from ..tools import clip, grid, primitives
+from .. import i18n
 from ..ui import hud
 from .classes import CLASSES as _CLASSES
 
@@ -20,7 +21,6 @@ def _after_load():
     """Realiza los ajustes que deben aplicarse después de cargar un archivo de Blender. Recupera la visibilidad del gizmo nativo y vuelve a activar el seguimiento de la cuadrícula."""
     settings.apply_native()
     preferences.load_theme()
-    preferences.load_look()
     try:
         from ..selector import keymap as sel_keymap     # tecla A del selector integrado según las preferencias
         sel_keymap.sync()
@@ -44,16 +44,16 @@ def _on_load(_dummy):
 
 
 def register():
-    """Registra las clases, propiedades, controladores de dibujo y manejadores que necesita el complemento. Comprueba primero que no esté registrado para evitar duplicar elementos."""
+    """Registra las clases, propiedades, iconos, traducciones y manejadores que necesita el complemento. Comprueba primero que no esté registrado para evitar duplicar elementos."""
     if hasattr(bpy.types.WindowManager, constants.PROP):
         return                                  # El complemento ya está registrado.
+    i18n.register()                             # traducciones (sistema de Blender)
     for cls in _CLASSES:
         bpy.utils.register_class(cls)
     setattr(bpy.types.WindowManager, constants.PROP,
             PointerProperty(type=settings.OGC_Settings))
     setattr(bpy.types.Scene, constants.UNITS_PROP,
             PointerProperty(type=settings.OGC_UnitSettings))
-    hud.install()
     try:
         from .. import selector                 # selector radial integrado (Select KMP)
         selector.register()
@@ -75,7 +75,7 @@ def unregister():
         bpy.app.handlers.load_post.remove(_on_load)
     grid.unwatch()
     clip.stop()
-    hud.remove()
+    hud.clear()
     try:
         from .. import selector
         selector.unregister()
@@ -90,3 +90,4 @@ def unregister():
             bpy.utils.unregister_class(cls)
         except RuntimeError:
             pass
+    i18n.unregister()

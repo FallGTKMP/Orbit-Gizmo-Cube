@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Orbit Gizmo Cube - Copyright (C) 2026 FALL GT KMP
 # Marcas persistentes en el visor: colorea los rasgos del último análisis y los numera.
 import bpy
 import gpu
@@ -5,9 +7,11 @@ from bpy_extras.view3d_utils import location_3d_to_region_2d
 
 from ..detect import cache
 from ..detect import analyzer as AZ
-from ..radial import draw as D
-from ..radial.items import KIND_COLOR
+from . import marks_draw as D
 from ..ops.features import KIND_SHORT
+
+KIND_COLOR = {AZ.FILLET: (0.20, 0.88, 0.75), AZ.CHAMFER: (1.00, 0.62, 0.22), AZ.HOLE: (0.64, 0.52, 1.00),
+              AZ.BOSS: (0.55, 0.92, 0.32), AZ.PLANAR: (0.55, 0.70, 0.85), AZ.CURVED: (0.95, 0.55, 0.85)}
 
 SHOW = (AZ.FILLET, AZ.CHAMFER, AZ.HOLE, AZ.BOSS, AZ.CURVED)
 _batches = {}   # (id(res), kind) -> batch
@@ -41,7 +45,7 @@ def _draw3d():
                 key = (id(res), kind)
                 live.add(key)
                 if key not in _batches:
-                    _batches[key] = D.tris3d(res.tri_pos.get(kind), None)
+                    _batches[key] = D.tris3d(res.tri_pos.get(kind))
                 D.draw_batch3d(_batches[key], (*KIND_COLOR[kind], 0.33), xray=sp.xray)
         for k in [k for k in _batches if k not in live]:
             del _batches[k]
@@ -79,7 +83,7 @@ def _draw2d():
                     col = KIND_COLOR[kind]
                     D.pill(p.x - tw / 2 - pad, p.y - th / 2 - pad, p.x + tw / 2 + pad, p.y + th / 2 + pad,
                            (*col, 0.9))
-                    D.text(p.x - tw / 2, p.y - th / 2, s, fs, (0.04, 0.05, 0.06, 1.0), shadow=False)
+                    D.text(p.x - tw / 2, p.y - th / 2, s, fs, (0.04, 0.05, 0.06, 1.0))
         gpu.state.blend_set('NONE')
     except Exception:
         import traceback
