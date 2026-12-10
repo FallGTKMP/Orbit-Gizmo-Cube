@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest a new idea or an improvement
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your idea! You can write in English or Spanish.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the feature or improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      description: What problem does it solve, or how would you use it?
+  - type: textarea
+    id: reference
+    attributes:
+      label: References
+      description: Similar features in other software (Inventor, FreeCAD, Fusion...), images or videos (optional).
